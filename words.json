@@ -1,0 +1,3128 @@
+{
+ "words": [
+  {
+   "id": "s001",
+   "term": "fog",
+   "pos": "n",
+   "def": "Thick cloud at ground level that greatly reduces visibility.",
+   "ex": "Departures are suspended because fog has reduced visibility to 200 metres.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s002",
+   "term": "haze",
+   "pos": "n",
+   "def": "Thin dust or smoke in the air that makes distant objects unclear.",
+   "ex": "The pilot reported that the field was hard to see in the haze.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s003",
+   "term": "drizzle",
+   "pos": "n",
+   "def": "Very light rain falling in small drops.",
+   "ex": "Light drizzle is reported at the field and braking action is good.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s004",
+   "term": "sleet",
+   "pos": "n",
+   "def": "A mixture of rain and partly melted snow or ice.",
+   "ex": "Sleet is falling at the aerodrome and the taxiways are slippery.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s005",
+   "term": "hail",
+   "pos": "n",
+   "def": "Small balls of ice that fall like rain, usually from thunderstorms.",
+   "ex": "The crew reported hail damage to the radome after crossing the cell.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s006",
+   "term": "gust",
+   "pos": "n",
+   "def": "A sudden, brief increase in wind speed.",
+   "ex": "Wind 270 degrees 15 knots with a maximum gust of 30 knots.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s007",
+   "term": "squall",
+   "pos": "n",
+   "def": "A sudden, strong wind that lasts for minutes, often with heavy rain.",
+   "ex": "A squall line is moving towards the airfield from the west.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s008",
+   "term": "overcast",
+   "pos": "adj",
+   "def": "Sky completely covered by cloud (8 oktas).",
+   "ex": "The field is overcast at 800 feet with light rain.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s009",
+   "term": "scattered",
+   "pos": "adj",
+   "def": "Describing clouds that cover only part of the sky (3–4 oktas).",
+   "ex": "Expect scattered clouds at 2,500 feet on final.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s010",
+   "term": "ceiling",
+   "pos": "n",
+   "def": "The height of the lowest cloud layer covering more than half the sky.",
+   "ex": "The ceiling has dropped below the landing minima.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s011",
+   "term": "icing",
+   "pos": "n",
+   "def": "Ice forming on the aircraft's surfaces in flight.",
+   "ex": "The crew requested a lower level due to moderate icing.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s012",
+   "term": "slush",
+   "pos": "n",
+   "def": "Wet, partly melted snow lying on the ground.",
+   "ex": "The runway is contaminated with slush and braking action is medium.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s013",
+   "term": "windshear",
+   "pos": "n",
+   "def": "A sudden change in wind speed or direction over a short distance.",
+   "ex": "The preceding aircraft reported windshear on short final.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s014",
+   "term": "downdraft",
+   "pos": "n",
+   "def": "A strong current of air moving downward.",
+   "ex": "A severe downdraft near the ridge forced the glider to turn back.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s015",
+   "term": "crosswind",
+   "pos": "n",
+   "def": "Wind blowing across the runway rather than along it.",
+   "ex": "The crosswind component is close to the company limit.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s016",
+   "term": "tailwind",
+   "pos": "n",
+   "def": "Wind blowing from behind, in the same direction as the aircraft.",
+   "ex": "With a strong tailwind the flight arrived twenty minutes early.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s017",
+   "term": "dissipate",
+   "pos": "v",
+   "def": "To break up and gradually disappear.",
+   "ex": "The fog is expected to dissipate by mid-morning.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s018",
+   "term": "embedded",
+   "pos": "adj",
+   "def": "Hidden inside something, such as thunderstorms inside cloud layers.",
+   "ex": "The forecast warns of embedded thunderstorms along the airway.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s019",
+   "term": "fuselage",
+   "pos": "n",
+   "def": "The main body of an aircraft, where crew, passengers and cargo are carried.",
+   "ex": "The bird struck the forward fuselage just below the cockpit.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s020",
+   "term": "empennage",
+   "pos": "n",
+   "def": "The tail section of an aircraft, including the fin and tailplane.",
+   "ex": "Ground crew found damage to the empennage during the walk-around.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s021",
+   "term": "aileron",
+   "pos": "n",
+   "def": "A control surface on the wing that rolls the aircraft left or right.",
+   "ex": "The pilot reported a jammed aileron and requested a straight-in approach.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s022",
+   "term": "rudder",
+   "pos": "n",
+   "def": "The control surface on the fin used to turn the aircraft's nose left or right.",
+   "ex": "After the failure the crew steered with rudder and differential thrust.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s023",
+   "term": "elevator",
+   "pos": "n",
+   "def": "The control surface on the tail used to pitch the nose up or down.",
+   "ex": "A problem with the elevator trim made the aircraft difficult to control.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s024",
+   "term": "flaps",
+   "pos": "n",
+   "def": "Surfaces on the wing's trailing edge that increase lift for takeoff and landing.",
+   "ex": "The crew declared a flaps problem and asked for a long final.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s025",
+   "term": "slats",
+   "pos": "n",
+   "def": "Surfaces on the wing's leading edge that extend to give more lift at low speed.",
+   "ex": "The slats failed to extend, so the approach speed will be higher than normal.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s026",
+   "term": "spoilers",
+   "pos": "n",
+   "def": "Panels on the wing that reduce lift and help slow the aircraft.",
+   "ex": "The spoilers deployed automatically on touchdown.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s027",
+   "term": "winglet",
+   "pos": "n",
+   "def": "A small vertical surface at the wing tip that reduces drag.",
+   "ex": "The tug damaged the left winglet during pushback.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s028",
+   "term": "cowling",
+   "pos": "n",
+   "def": "The removable cover around an aircraft engine.",
+   "ex": "A panel of the engine cowling opened shortly after rotation.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s029",
+   "term": "nosewheel",
+   "pos": "n",
+   "def": "The wheel under the front of the aircraft.",
+   "ex": "The nosewheel is stuck at ninety degrees and the aircraft cannot taxi.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s030",
+   "term": "windshield",
+   "pos": "n",
+   "def": "The front window of the cockpit.",
+   "ex": "The crew reported a cracked windshield and requested descent.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s031",
+   "term": "pitot tube",
+   "pos": "n",
+   "def": "A small probe that measures airspeed from air pressure.",
+   "ex": "A blocked pitot tube caused unreliable speed indications.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s032",
+   "term": "airframe",
+   "pos": "n",
+   "def": "The structure of an aircraft, not including the engines.",
+   "ex": "The operator reported airframe icing during the climb.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s033",
+   "term": "undercarriage",
+   "pos": "n",
+   "def": "The landing gear of an aircraft (mainly British English).",
+   "ex": "The undercarriage failed to retract after departure.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s034",
+   "term": "canopy",
+   "pos": "n",
+   "def": "The transparent cover over the cockpit of a light or military aircraft.",
+   "ex": "The instructor reported that the canopy opened in flight.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s035",
+   "term": "propeller",
+   "pos": "n",
+   "def": "Rotating blades that pull a piston aircraft through the air.",
+   "ex": "A propeller strike during the landing roll damaged the engine.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s036",
+   "term": "stall",
+   "pos": "n",
+   "def": "A loss of lift caused by too high an angle between the wing and the airflow.",
+   "ex": "The aircraft entered a stall during the steep turn and lost 500 feet.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s037",
+   "term": "flameout",
+   "pos": "n",
+   "def": "An engine failure in which combustion stops in a jet engine.",
+   "ex": "The fighter suffered a flameout at high altitude and is gliding towards the field.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s038",
+   "term": "decompression",
+   "pos": "n",
+   "def": "A sudden loss of cabin pressure.",
+   "ex": "Following the decompression the flight is in an emergency descent.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s039",
+   "term": "pressurization",
+   "pos": "n",
+   "def": "The system that keeps cabin air pressure at a safe level.",
+   "ex": "A pressurization failure forced the crew to stop the climb at FL100.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s040",
+   "term": "jettison",
+   "pos": "v",
+   "def": "To deliberately drop fuel or cargo from an aircraft to reduce weight.",
+   "ex": "The crew needs twenty minutes to jettison fuel before landing.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s041",
+   "term": "bird strike",
+   "pos": "n",
+   "def": "A collision between an aircraft and a bird.",
+   "ex": "After a bird strike on departure the crew is returning to the field.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s042",
+   "term": "reverse thrust",
+   "pos": "n",
+   "def": "Engine power directed forward to slow the aircraft after landing.",
+   "ex": "One engine's reverse thrust is unserviceable, so the landing distance will increase.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s043",
+   "term": "eject",
+   "pos": "v",
+   "def": "To leave an aircraft in an emergency using an ejection seat.",
+   "ex": "The pilot was forced to eject and a parachute was seen north of the field.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s044",
+   "term": "afterburner",
+   "pos": "n",
+   "def": "A system that injects fuel into a jet's exhaust for extra thrust.",
+   "ex": "The fighters will depart with afterburner and climb rapidly.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s045",
+   "term": "ditching",
+   "pos": "n",
+   "def": "An emergency landing on water.",
+   "ex": "The crew is preparing for ditching and requests rescue boats.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s046",
+   "term": "evacuate",
+   "pos": "v",
+   "def": "To move all people out of an aircraft or building quickly for safety.",
+   "ex": "The captain decided to evacuate on the runway via the slides.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s047",
+   "term": "stowaway",
+   "pos": "n",
+   "def": "A person hiding on an aircraft to travel without permission.",
+   "ex": "Ground staff suspect a stowaway is hiding in the wheel well.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s048",
+   "term": "unruly",
+   "pos": "adj",
+   "def": "Behaving badly and refusing to follow rules or instructions.",
+   "ex": "The crew reported an unruly passenger disturbing the cabin.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s049",
+   "term": "disruptive",
+   "pos": "adj",
+   "def": "Causing trouble and preventing normal activity from continuing.",
+   "ex": "A disruptive passenger has been restrained by the cabin crew.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s050",
+   "term": "intoxicated",
+   "pos": "adj",
+   "def": "Strongly affected by alcohol or drugs.",
+   "ex": "An intoxicated passenger refused to remain seated during the descent.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s051",
+   "term": "unconscious",
+   "pos": "adj",
+   "def": "Not awake and not aware, as if in a deep sleep.",
+   "ex": "A passenger is unconscious and not responding to the crew.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s052",
+   "term": "cardiac arrest",
+   "pos": "n",
+   "def": "A medical emergency in which the heart stops beating.",
+   "ex": "A passenger suffered a cardiac arrest and CPR is in progress.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s053",
+   "term": "stroke",
+   "pos": "n",
+   "def": "A sudden medical problem caused by a blocked or burst blood vessel in the brain.",
+   "ex": "The crew suspect a passenger has had a stroke and request priority landing.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s054",
+   "term": "seizure",
+   "pos": "n",
+   "def": "A sudden attack of uncontrolled shaking, as in epilepsy.",
+   "ex": "A child on board is having a seizure and a doctor is assisting.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s055",
+   "term": "choke",
+   "pos": "v",
+   "def": "To be unable to breathe because the throat is blocked.",
+   "ex": "A passenger began to choke on food during the meal service.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s056",
+   "term": "fracture",
+   "pos": "n",
+   "def": "A broken bone.",
+   "ex": "A member of the cabin crew has a suspected fracture after severe turbulence.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s057",
+   "term": "casualty",
+   "pos": "n",
+   "def": "A person injured or killed in an accident.",
+   "ex": "Fire services report one casualty with minor burns.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s058",
+   "term": "stretcher",
+   "pos": "n",
+   "def": "A light bed used to carry a sick or injured person.",
+   "ex": "The passenger will need a stretcher and an ambulance on arrival.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s059",
+   "term": "paramedic",
+   "pos": "n",
+   "def": "A person trained to give emergency medical help.",
+   "ex": "A paramedic team will meet the aircraft at the stand.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s060",
+   "term": "resuscitate",
+   "pos": "v",
+   "def": "To bring someone back to consciousness, for example with CPR.",
+   "ex": "The crew are attempting to resuscitate the passenger.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s061",
+   "term": "fumes",
+   "pos": "n",
+   "def": "Smoke or gas with a strong or dangerous smell.",
+   "ex": "The crew reported fumes in the cockpit and are on oxygen.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s062",
+   "term": "hoax",
+   "pos": "n",
+   "def": "A false alarm or trick meant to deceive people.",
+   "ex": "Security assess that the threat was probably a hoax.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s063",
+   "term": "forced landing",
+   "pos": "n",
+   "def": "An unplanned landing made because the aircraft cannot stay in the air.",
+   "ex": "The light aircraft made a forced landing in a field after engine failure.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s064",
+   "term": "precautionary",
+   "pos": "adj",
+   "def": "Done to prevent possible problems before they happen.",
+   "ex": "The crew elected a precautionary landing because of a burning smell.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s065",
+   "term": "endurance",
+   "pos": "n",
+   "def": "The length of time an aircraft can remain flying with the fuel on board.",
+   "ex": "The pilot reports endurance of ninety minutes remaining.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s066",
+   "term": "souls",
+   "pos": "n",
+   "def": "In aviation, the total number of people on board an aircraft.",
+   "ex": "Confirm souls on board and fuel remaining for the fire services.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s067",
+   "term": "distress",
+   "pos": "n",
+   "def": "A condition of being threatened by serious danger and needing immediate help.",
+   "ex": "A MAYDAY call indicates that the aircraft is in distress.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s068",
+   "term": "urgency",
+   "pos": "n",
+   "def": "A condition concerning safety that needs a quick response, but with no immediate danger.",
+   "ex": "A PAN PAN call signals urgency rather than distress.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s069",
+   "term": "restrain",
+   "pos": "v",
+   "def": "To hold someone back physically to stop them causing harm.",
+   "ex": "Cabin crew had to restrain the passenger with the help of two travellers.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s070",
+   "term": "apron",
+   "pos": "n",
+   "def": "The area of an airport where aircraft park, load and refuel.",
+   "ex": "The aircraft will be towed from the runway to the apron.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s071",
+   "term": "stand",
+   "pos": "n",
+   "def": "A marked parking position for an aircraft.",
+   "ex": "The stand is still occupied, so expect a short delay after landing.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s072",
+   "term": "pushback",
+   "pos": "n",
+   "def": "Moving an aircraft backwards from the stand with a tug.",
+   "ex": "The flight is ready for pushback and start-up.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s073",
+   "term": "tow",
+   "pos": "v",
+   "def": "To pull an aircraft with a vehicle.",
+   "ex": "A tug will tow the disabled aircraft clear of the runway.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s074",
+   "term": "marshaller",
+   "pos": "n",
+   "def": "A ground person who guides aircraft into parking positions with hand signals.",
+   "ex": "Follow the marshaller to stand 12.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s075",
+   "term": "de-ice",
+   "pos": "v",
+   "def": "To remove ice or snow from an aircraft before departure.",
+   "ex": "The crew requested to de-ice before departure.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s076",
+   "term": "backtrack",
+   "pos": "v",
+   "def": "To taxi along the runway in the direction opposite to its use.",
+   "ex": "The aircraft will backtrack and line up runway 21.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s077",
+   "term": "vacate",
+   "pos": "v",
+   "def": "To leave a runway, level or area.",
+   "ex": "Report when you vacate the runway.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s078",
+   "term": "incursion",
+   "pos": "n",
+   "def": "An unauthorized entry into an area, especially a runway.",
+   "ex": "A vehicle entering without clearance caused a runway incursion.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s079",
+   "term": "FOD",
+   "pos": "n",
+   "def": "Foreign Object Debris — loose objects that can damage aircraft.",
+   "ex": "The runway is closed for inspection after a report of FOD.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s080",
+   "term": "jet blast",
+   "pos": "n",
+   "def": "The fast, powerful stream of air behind a jet engine.",
+   "ex": "Equipment on the apron was blown over by jet blast.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s081",
+   "term": "disabled",
+   "pos": "adj",
+   "def": "Unable to move or work because of damage or failure.",
+   "ex": "A disabled aircraft on the taxiway is blocking the exit.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s082",
+   "term": "overrun",
+   "pos": "n",
+   "def": "Going past the end of the runway during takeoff or landing.",
+   "ex": "The wet runway contributed to the overrun on landing.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s083",
+   "term": "skid",
+   "pos": "v",
+   "def": "To slide without control on a slippery surface.",
+   "ex": "The aircraft began to skid on the icy taxiway.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s084",
+   "term": "bogged",
+   "pos": "adj",
+   "def": "Stuck in soft or muddy ground.",
+   "ex": "The aircraft left the taxiway and is bogged in the grass.",
+   "cat": "GND",
+   "lvl": 3
+  },
+  {
+   "id": "s085",
+   "term": "bank",
+   "pos": "v",
+   "def": "To tilt the aircraft's wings to one side in a turn.",
+   "ex": "The traffic was seen to bank sharply away at the last moment.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s086",
+   "term": "pitch",
+   "pos": "n",
+   "def": "The up or down angle of the aircraft's nose.",
+   "ex": "The crew reported problems controlling the pitch of the aircraft.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s087",
+   "term": "yaw",
+   "pos": "n",
+   "def": "Rotation of the aircraft's nose to the left or right.",
+   "ex": "Loss of the rudder caused an uncontrolled yaw to the left.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s088",
+   "term": "drift",
+   "pos": "v",
+   "def": "To be carried slowly off course, usually by the wind.",
+   "ex": "The balloon continues to drift towards the airway.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s089",
+   "term": "glide",
+   "pos": "v",
+   "def": "To fly without engine power, descending gradually.",
+   "ex": "After the engine failure the aircraft can glide about eight miles.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s090",
+   "term": "level off",
+   "pos": "v",
+   "def": "To stop climbing or descending and stay at one altitude.",
+   "ex": "Instruct the flight to level off at FL240 due to crossing traffic.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s091",
+   "term": "overshoot",
+   "pos": "v",
+   "def": "To go past the intended point, such as a runway, level or heading.",
+   "ex": "The aircraft is likely to overshoot the localizer during the turn.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s092",
+   "term": "undershoot",
+   "pos": "v",
+   "def": "To land or arrive short of the intended point.",
+   "ex": "In the strong headwind the glider may undershoot the field.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s093",
+   "term": "veer",
+   "pos": "v",
+   "def": "To change direction suddenly; of wind, to change clockwise.",
+   "ex": "The aircraft was observed to veer left after touchdown.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s094",
+   "term": "plummet",
+   "pos": "v",
+   "def": "To fall very quickly and suddenly.",
+   "ex": "Radar showed the target plummet several thousand feet in seconds.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s095",
+   "term": "soar",
+   "pos": "v",
+   "def": "To fly high or rise quickly, often without engine power.",
+   "ex": "Gliders use ridge lift to soar along the mountains.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s096",
+   "term": "swerve",
+   "pos": "v",
+   "def": "To change direction suddenly, usually to avoid something.",
+   "ex": "The vehicle had to swerve to avoid the taxiing aircraft.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s097",
+   "term": "hover",
+   "pos": "v",
+   "def": "To stay in one place in the air, like a helicopter.",
+   "ex": "The police helicopter will hover over the stadium at 1,500 feet.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s098",
+   "term": "touch-and-go",
+   "pos": "n",
+   "def": "A training landing in which the aircraft lands and immediately takes off again.",
+   "ex": "The Cessna is cleared for a touch-and-go on runway 29.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s099",
+   "term": "buffet",
+   "pos": "n",
+   "def": "Shaking of the aircraft caused by disturbed airflow, often near the stall.",
+   "ex": "The crew felt heavy buffet as the speed decayed in the turn.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s100",
+   "term": "divert",
+   "pos": "v",
+   "def": "To change destination and fly to a different aerodrome.",
+   "ex": "Because of the closed runway the flight will divert to Cyprus.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s101",
+   "term": "alternate",
+   "pos": "n",
+   "def": "An aerodrome where a flight can land if landing at the destination is not possible.",
+   "ex": "The crew request the latest weather at their alternate.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s102",
+   "term": "detour",
+   "pos": "n",
+   "def": "A longer route used to avoid a problem area.",
+   "ex": "Expect a small detour around the active military area.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s103",
+   "term": "congestion",
+   "pos": "n",
+   "def": "Overcrowding; too much traffic in one place at one time.",
+   "ex": "Expect holding due to congestion in the terminal area.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s104",
+   "term": "bottleneck",
+   "pos": "n",
+   "def": "A narrow point where flow slows down and queues form.",
+   "ex": "The single exit taxiway is a bottleneck during peak hours.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s105",
+   "term": "adjacent",
+   "pos": "adj",
+   "def": "Next to or very close to something.",
+   "ex": "Coordinate the level change with the adjacent sector.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s106",
+   "term": "corridor",
+   "pos": "n",
+   "def": "A narrow strip of airspace that aircraft must follow.",
+   "ex": "The flight will cross the border via the agreed corridor.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s107",
+   "term": "boundary",
+   "pos": "n",
+   "def": "The line where one area ends and another begins.",
+   "ex": "Transfer the aircraft before it reaches the sector boundary.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s108",
+   "term": "vicinity",
+   "pos": "n",
+   "def": "The area near or around a place.",
+   "ex": "Gliders are reported operating in the vicinity of the field.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s109",
+   "term": "reroute",
+   "pos": "v",
+   "def": "To give a flight a new route.",
+   "ex": "Storm cells on the airway mean we must reroute several flights.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s110",
+   "term": "terrain",
+   "pos": "n",
+   "def": "The land surface and its features, such as mountains and valleys.",
+   "ex": "The minimum level in that sector is high because of the terrain.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s111",
+   "term": "obstruction",
+   "pos": "n",
+   "def": "An object that blocks the way, such as a crane or a mast.",
+   "ex": "A new crane is listed as an obstruction on the approach path.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s112",
+   "term": "garbled",
+   "pos": "adj",
+   "def": "Mixed up and impossible to understand (of a message).",
+   "ex": "The readback was garbled, so ask the pilot to say again.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s113",
+   "term": "unreadable",
+   "pos": "adj",
+   "def": "Impossible to understand when heard (radio quality 1).",
+   "ex": "Your transmission is unreadable, try the backup frequency.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s114",
+   "term": "interference",
+   "pos": "n",
+   "def": "Unwanted signals or noise that disturb radio reception.",
+   "ex": "There is interference on the frequency from a nearby station.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s115",
+   "term": "blocked",
+   "pos": "adj",
+   "def": "Covered by another transmission made at the same time.",
+   "ex": "Your call was blocked, transmit again.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s116",
+   "term": "broken",
+   "pos": "adj",
+   "def": "Heard with gaps or interruptions (of a transmission).",
+   "ex": "You are broken and barely readable, check your transmitter.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s117",
+   "term": "carrier",
+   "pos": "n",
+   "def": "A radio signal transmitted without any voice on it.",
+   "ex": "An open carrier on the frequency suggests a stuck microphone.",
+   "cat": "COM",
+   "lvl": 3
+  },
+  {
+   "id": "s118",
+   "term": "relay",
+   "pos": "v",
+   "def": "To pass a message from one station to another.",
+   "ex": "Ask the preceding flight to relay the clearance.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s119",
+   "term": "distorted",
+   "pos": "adj",
+   "def": "Changed so that the sound is unclear or unnatural.",
+   "ex": "Your transmission is distorted and difficult to read.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s120",
+   "term": "faint",
+   "pos": "adj",
+   "def": "Very weak and difficult to hear or see.",
+   "ex": "A faint ELT signal was heard on the emergency frequency.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s121",
+   "term": "simultaneous",
+   "pos": "adj",
+   "def": "Happening at exactly the same time.",
+   "ex": "Two simultaneous transmissions blocked each other on the frequency.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s122",
+   "term": "comply",
+   "pos": "v",
+   "def": "To do what a rule or instruction requires.",
+   "ex": "The pilot is unable to comply with the crossing restriction.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s123",
+   "term": "anticipate",
+   "pos": "v",
+   "def": "To expect something and prepare for it before it happens.",
+   "ex": "We anticipate a short delay due to the runway change.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s124",
+   "term": "ascertain",
+   "pos": "v",
+   "def": "To find out something for certain.",
+   "ex": "Try to ascertain the pilot's intentions.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s125",
+   "term": "notify",
+   "pos": "v",
+   "def": "To officially inform someone about something.",
+   "ex": "Notify the supervisor of any loss of separation.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s126",
+   "term": "malfunction",
+   "pos": "n",
+   "def": "A failure to work correctly.",
+   "ex": "The crew reported a transponder malfunction.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s127",
+   "term": "discrepancy",
+   "pos": "n",
+   "def": "A difference between two things that should be the same.",
+   "ex": "There is a discrepancy between the flight plan and the clearance.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s128",
+   "term": "feasible",
+   "pos": "adj",
+   "def": "Possible and practical to do.",
+   "ex": "A visual approach is not feasible in the current weather.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s129",
+   "term": "imminent",
+   "pos": "adj",
+   "def": "About to happen very soon.",
+   "ex": "The crew report that fuel exhaustion is imminent.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s130",
+   "term": "jeopardize",
+   "pos": "v",
+   "def": "To put something in danger or at risk.",
+   "ex": "An early descent would jeopardize separation with the crossing traffic.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s131",
+   "term": "mitigate",
+   "pos": "v",
+   "def": "To make a risk or problem less severe.",
+   "ex": "The new procedure is intended to mitigate the risk of level busts.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s132",
+   "term": "hamper",
+   "pos": "v",
+   "def": "To make something difficult to do; to slow progress.",
+   "ex": "Heavy snow continues to hamper the clearing of the runway.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s133",
+   "term": "encounter",
+   "pos": "v",
+   "def": "To meet or experience something, often unexpectedly.",
+   "ex": "The flight expects to encounter moderate turbulence over the coast.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s134",
+   "term": "adequate",
+   "pos": "adj",
+   "def": "Good enough or sufficient for a purpose.",
+   "ex": "Confirm that the remaining fuel is adequate for the holding delay.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s135",
+   "term": "exceed",
+   "pos": "v",
+   "def": "To go beyond a limit or amount.",
+   "ex": "Do not exceed 250 knots below FL100.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s136",
+   "term": "promptly",
+   "pos": "adv",
+   "def": "Quickly and without delay.",
+   "ex": "Vacate the runway promptly, traffic is on four-mile final.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s137",
+   "term": "momentarily",
+   "pos": "adv",
+   "def": "For a moment (British English); very soon (American English).",
+   "ex": "The American crew said they would be airborne momentarily, meaning very soon.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s138",
+   "term": "backlog",
+   "pos": "n",
+   "def": "An amount of work waiting to be done.",
+   "ex": "The ground stop created a backlog of departures.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s139",
+   "term": "curfew",
+   "pos": "n",
+   "def": "A period, usually at night, when flights are not permitted.",
+   "ex": "The flight must land before the night curfew begins.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s140",
+   "term": "shortage",
+   "pos": "n",
+   "def": "A situation in which there is not enough of something.",
+   "ex": "A staff shortage forced the unit to combine sectors.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s141",
+   "term": "consecutive",
+   "pos": "adj",
+   "def": "Following one after another without a break.",
+   "ex": "Three consecutive go-arounds were flown in the fog.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s142",
+   "term": "intermittent",
+   "pos": "adj",
+   "def": "Stopping and starting at irregular intervals.",
+   "ex": "The aircraft's radar label is intermittent due to poor coverage.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s143",
+   "term": "erratic",
+   "pos": "adj",
+   "def": "Irregular and unpredictable in movement or behaviour.",
+   "ex": "The unknown target is flying an erratic track south of the airway.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s144",
+   "term": "unresponsive",
+   "pos": "adj",
+   "def": "Not answering or reacting to calls or actions.",
+   "ex": "The aircraft has been unresponsive to radio calls for ten minutes.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s145",
+   "term": "deviate",
+   "pos": "v",
+   "def": "To move away from a planned route or standard.",
+   "ex": "The flight requests to deviate ten miles right of track to avoid weather.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s146",
+   "term": "outage",
+   "pos": "n",
+   "def": "A period when equipment or a service does not work.",
+   "ex": "A planned radar outage is scheduled for tonight's maintenance.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s147",
+   "term": "degraded",
+   "pos": "adj",
+   "def": "Working at a reduced level of quality or performance.",
+   "ex": "Radar coverage is degraded below FL150 in that area.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s148",
+   "term": "spurious",
+   "pos": "adj",
+   "def": "False or fake; appearing real but not genuine.",
+   "ex": "The warning proved to be spurious and the system was reset.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s149",
+   "term": "overdue",
+   "pos": "adj",
+   "def": "Not arrived or not done by the expected time.",
+   "ex": "The light aircraft is overdue and alerting action has started.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s150",
+   "term": "unmanned",
+   "pos": "adj",
+   "def": "Operating without any people on board.",
+   "ex": "An unmanned aircraft was reported at 2,000 feet near the CTR.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s151",
+   "term": "rotation",
+   "pos": "n",
+   "def": "The moment during takeoff when the pilot raises the nose to lift off.",
+   "ex": "The bird strike occurred just after rotation.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s152",
+   "term": "liftoff",
+   "pos": "n",
+   "def": "The moment the aircraft leaves the ground.",
+   "ex": "The right engine lost power seconds after liftoff.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s153",
+   "term": "climb-out",
+   "pos": "n",
+   "def": "The climbing phase immediately after takeoff.",
+   "ex": "The crew reported a flock of birds during the initial climb-out.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s154",
+   "term": "flare",
+   "pos": "n",
+   "def": "The nose-up movement just before touchdown that softens the landing.",
+   "ex": "A gust of wind lifted the wing during the flare.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s155",
+   "term": "abort",
+   "pos": "v",
+   "def": "To stop an action, such as a takeoff, before it is completed.",
+   "ex": "The crew had to abort the takeoff at high speed.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s156",
+   "term": "attitude",
+   "pos": "n",
+   "def": "The position of the aircraft's nose and wings relative to the horizon.",
+   "ex": "The crew reported an unusual attitude after the autopilot disconnected.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s157",
+   "term": "roll",
+   "pos": "n",
+   "def": "Rotation of the aircraft around its nose-to-tail axis.",
+   "ex": "The aircraft entered an uncommanded roll to the right.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s158",
+   "term": "spin",
+   "pos": "n",
+   "def": "A rapid rotation of the aircraft while descending in a stalled condition.",
+   "ex": "The instructor recovered from the spin at a safe height.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s159",
+   "term": "spiral",
+   "pos": "n",
+   "def": "A steep, turning descent with increasing speed.",
+   "ex": "Radar showed the target in a descending spiral before contact was lost.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s160",
+   "term": "dive",
+   "pos": "n",
+   "def": "A steep, fast descent with the nose pointing down.",
+   "ex": "The fighter made a steep dive towards the training area.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s161",
+   "term": "inverted",
+   "pos": "adj",
+   "def": "Flying upside down.",
+   "ex": "A witness saw the aircraft flying inverted at low level.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s162",
+   "term": "aerobatics",
+   "pos": "n",
+   "def": "Spectacular flying manoeuvres such as loops and rolls.",
+   "ex": "Aerobatics are not permitted in controlled airspace without prior approval.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s163",
+   "term": "upset",
+   "pos": "n",
+   "def": "A sudden, unintended loss of the aircraft's normal flying attitude.",
+   "ex": "Wake turbulence caused an upset shortly after the heavy jet passed.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s164",
+   "term": "recover",
+   "pos": "v",
+   "def": "To regain normal, controlled flight after a dangerous situation.",
+   "ex": "The pilot managed to recover from the stall at 3,000 feet.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s165",
+   "term": "oscillate",
+   "pos": "v",
+   "def": "To swing repeatedly back and forth.",
+   "ex": "The aircraft began to oscillate in pitch during the approach.",
+   "cat": "MOV",
+   "lvl": 3
+  },
+  {
+   "id": "s166",
+   "term": "evasive",
+   "pos": "adj",
+   "def": "Done to avoid something, especially a collision.",
+   "ex": "The crew took evasive action to avoid the drone.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s167",
+   "term": "vortex",
+   "pos": "n",
+   "def": "A spinning mass of air, such as the flow behind an aircraft's wingtip.",
+   "ex": "Each wingtip of the heavy jet trails a powerful vortex.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s168",
+   "term": "jet stream",
+   "pos": "n",
+   "def": "A narrow band of very strong wind at high altitude.",
+   "ex": "Eastbound flights picked up 90 knots of tailwind in the jet stream.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s169",
+   "term": "updraft",
+   "pos": "n",
+   "def": "A strong current of air moving upward.",
+   "ex": "A powerful updraft lifted the glider two thousand feet.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s170",
+   "term": "contrail",
+   "pos": "n",
+   "def": "A white line of condensation left in the sky by a high-flying aircraft.",
+   "ex": "The fighter was visible only by its contrail.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s171",
+   "term": "thrust",
+   "pos": "n",
+   "def": "The forward force produced by the engines.",
+   "ex": "The crew reported a loss of thrust on the left engine.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s172",
+   "term": "lift",
+   "pos": "n",
+   "def": "The upward force, created mainly by the wings, that keeps an aircraft flying.",
+   "ex": "Ice on the wings reduces lift and increases the stall speed.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s173",
+   "term": "drag",
+   "pos": "n",
+   "def": "The air resistance that slows an aircraft down.",
+   "ex": "The stuck landing gear creates extra drag and increases fuel burn.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s174",
+   "term": "throttle",
+   "pos": "n",
+   "def": "The lever that controls engine power.",
+   "ex": "The engine did not respond to throttle movement.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s175",
+   "term": "trim",
+   "pos": "n",
+   "def": "A system that removes steady pressure from the flight controls.",
+   "ex": "A runaway trim forced the crew to fly the aircraft manually.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s176",
+   "term": "vibration",
+   "pos": "n",
+   "def": "A rapid shaking movement.",
+   "ex": "The crew reported severe vibration from the number two engine.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s177",
+   "term": "surge",
+   "pos": "n",
+   "def": "A violent disturbance of the airflow through a jet engine, often with loud bangs.",
+   "ex": "Passengers heard bangs consistent with an engine surge.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s178",
+   "term": "overheat",
+   "pos": "v",
+   "def": "To become too hot.",
+   "ex": "The left engine began to overheat during the climb.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s179",
+   "term": "shut down",
+   "pos": "v",
+   "def": "To switch off an engine or system completely.",
+   "ex": "The crew elected to shut down the affected engine.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s180",
+   "term": "relight",
+   "pos": "v",
+   "def": "To restart a jet engine in flight.",
+   "ex": "The crew will attempt to relight the engine at a lower level.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s181",
+   "term": "windmilling",
+   "pos": "adj",
+   "def": "Turning freely in the airflow without engine power.",
+   "ex": "The propeller was windmilling after the engine failure.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s182",
+   "term": "overspeed",
+   "pos": "n",
+   "def": "Exceeding the maximum allowed speed for the aircraft or one of its systems.",
+   "ex": "The crew reported a flap overspeed during the descent.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s183",
+   "term": "gauge",
+   "pos": "n",
+   "def": "An instrument that displays a measurement, such as fuel quantity.",
+   "ex": "The fuel gauge shows less fuel than the flight plan predicted.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s184",
+   "term": "tanker",
+   "pos": "n",
+   "def": "An aircraft that carries fuel to refuel other aircraft in flight.",
+   "ex": "The tanker is holding in the refuelling area at FL220.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s185",
+   "term": "fuel starvation",
+   "pos": "n",
+   "def": "An engine stoppage caused by fuel not reaching the engine, although fuel is still on board.",
+   "ex": "Investigators suspect fuel starvation caused by a blocked line.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s186",
+   "term": "fuel exhaustion",
+   "pos": "n",
+   "def": "An engine stoppage caused by running out of fuel completely.",
+   "ex": "After the long diversion the crew was close to fuel exhaustion.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s187",
+   "term": "belly landing",
+   "pos": "n",
+   "def": "A landing made on the aircraft's underside with the landing gear up.",
+   "ex": "The crew is preparing for a belly landing after the gear failed to extend.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s188",
+   "term": "brace",
+   "pos": "v",
+   "def": "To press the body into a protective position before an impact.",
+   "ex": "Passengers were told to brace just before the emergency landing.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s189",
+   "term": "overweight",
+   "pos": "adj",
+   "def": "Heavier than the maximum weight allowed, especially for landing.",
+   "ex": "The aircraft will land overweight and requires an inspection after arrival.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s190",
+   "term": "intercept",
+   "pos": "v",
+   "def": "To fly to meet another aircraft, or to join a route or signal.",
+   "ex": "Two fighters were scrambled to intercept the unidentified aircraft.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s191",
+   "term": "scramble",
+   "pos": "v",
+   "def": "To take off as quickly as possible, usually for a military interception.",
+   "ex": "The alert jets can scramble within five minutes.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s192",
+   "term": "escort",
+   "pos": "v",
+   "def": "To fly alongside another aircraft to guide or protect it.",
+   "ex": "The fighters will escort the airliner until it lands.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s193",
+   "term": "level bust",
+   "pos": "n",
+   "def": "An unintended deviation from the cleared flight level.",
+   "ex": "A misheard clearance resulted in a level bust of 600 feet.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s194",
+   "term": "near miss",
+   "pos": "n",
+   "def": "An incident in which aircraft pass dangerously close to each other.",
+   "ex": "Both crews filed reports after the near miss over the beacon.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s195",
+   "term": "ferry flight",
+   "pos": "n",
+   "def": "A flight made to move an aircraft to another location, without passengers or cargo.",
+   "ex": "The aircraft is on a ferry flight to its new operator.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s196",
+   "term": "decelerate",
+   "pos": "v",
+   "def": "To slow down.",
+   "ex": "Expect the traffic to decelerate passing ten thousand feet.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s197",
+   "term": "approach",
+   "pos": "n",
+   "def": "The phase of flight in which an aircraft descends and manoeuvres towards landing.",
+   "ex": "The aircraft is cleared for the ILS approach runway 12.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s198",
+   "term": "overtake",
+   "pos": "v",
+   "def": "To catch up with and pass another aircraft moving in the same direction.",
+   "ex": "The jet is faster and will overtake the turboprop before the boundary.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s199",
+   "term": "discretion",
+   "pos": "n",
+   "def": "The freedom to decide for yourself when or how to act.",
+   "ex": "Descend at your discretion and report leaving FL310.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s200",
+   "term": "unrestricted",
+   "pos": "adj",
+   "def": "Without any limits or conditions.",
+   "ex": "Unrestricted climb approved, no crossing traffic.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s201",
+   "term": "restriction",
+   "pos": "n",
+   "def": "A rule or condition that limits what can be done.",
+   "ex": "The crew cannot meet the speed restriction on the arrival.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s202",
+   "term": "amended",
+   "pos": "adj",
+   "def": "Changed or corrected, usually in a small way.",
+   "ex": "An amended clearance will be issued after coordination.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s203",
+   "term": "revised",
+   "pos": "adj",
+   "def": "Updated with new information.",
+   "ex": "Pass a revised estimate for the boundary fix.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s204",
+   "term": "pending",
+   "pos": "adj",
+   "def": "Waiting to be decided or completed.",
+   "ex": "Further climb is pending approval from the military sector.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s205",
+   "term": "subject to",
+   "pos": "phrase",
+   "def": "Depending on; only happening if a condition is met.",
+   "ex": "The direct routing is subject to military activity.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s206",
+   "term": "traffic permitting",
+   "pos": "phrase",
+   "def": "Only if the traffic situation allows it.",
+   "ex": "Expect a higher level in ten minutes, traffic permitting.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s207",
+   "term": "workload",
+   "pos": "n",
+   "def": "The amount of work a person has to do.",
+   "ex": "Combining the sectors doubled the controller's workload.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s208",
+   "term": "expedite",
+   "pos": "v",
+   "def": "To do something quickly and without delay.",
+   "ex": "Expedite the descent, there is crossing traffic above.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s209",
+   "term": "suspend",
+   "pos": "v",
+   "def": "To stop something temporarily.",
+   "ex": "The tower will suspend departures during the runway inspection.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s210",
+   "term": "precedence",
+   "pos": "n",
+   "def": "The right to come first; priority in order.",
+   "ex": "Ambulance flights take precedence over routine traffic.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s211",
+   "term": "uninterrupted",
+   "pos": "adj",
+   "def": "Continuing without any stops or breaks.",
+   "ex": "The procedure allows an uninterrupted descent from cruise to final.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s212",
+   "term": "revert",
+   "pos": "v",
+   "def": "To go back to a previous state or method.",
+   "ex": "If the datalink fails, revert to voice coordination.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s213",
+   "term": "outstanding",
+   "pos": "adj",
+   "def": "Not yet dealt with or completed.",
+   "ex": "There is still an outstanding request for FL380.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s214",
+   "term": "due",
+   "pos": "adj",
+   "def": "Expected to arrive or happen at a particular time.",
+   "ex": "The inbound flight is due at the boundary fix at 1425.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s215",
+   "term": "further",
+   "pos": "adj",
+   "def": "Additional; more of the same.",
+   "ex": "Expect further climb in ten miles.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s216",
+   "term": "clearance limit",
+   "pos": "n",
+   "def": "The point to which an aircraft is cleared and beyond which it may not fly without a new clearance.",
+   "ex": "The clearance limit is the holding fix at the boundary.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s217",
+   "term": "block",
+   "pos": "n",
+   "def": "A range of levels or a section of airspace reserved together.",
+   "ex": "The exercise reserved a block of levels between FL200 and FL280.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s218",
+   "term": "abeam",
+   "pos": "adv",
+   "def": "To the side of the aircraft, at a right angle to its track.",
+   "ex": "Report abeam the field on the northbound airway.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s219",
+   "term": "reciprocal",
+   "pos": "adj",
+   "def": "Opposite in direction, such as tracks or headings 180 degrees apart.",
+   "ex": "The two aircraft are on reciprocal tracks at the same level.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s220",
+   "term": "converge",
+   "pos": "v",
+   "def": "To move closer together towards the same point.",
+   "ex": "The two tracks converge over the boundary fix.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s221",
+   "term": "diverge",
+   "pos": "v",
+   "def": "To move apart in different directions.",
+   "ex": "Turn the traffic ten degrees so that the tracks diverge.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s222",
+   "term": "merge",
+   "pos": "v",
+   "def": "To join together into one flow or stream.",
+   "ex": "The two arrival flows merge at the entry fix.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s223",
+   "term": "staggered",
+   "pos": "adj",
+   "def": "Arranged at alternating positions or times so that things do not coincide.",
+   "ex": "Opposite flows use staggered levels along the corridor.",
+   "cat": "NAV",
+   "lvl": 3
+  },
+  {
+   "id": "s224",
+   "term": "closing",
+   "pos": "adj",
+   "def": "Getting nearer; reducing the distance between two aircraft.",
+   "ex": "The conflicting traffic is closing fast from the west.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s225",
+   "term": "head-on",
+   "pos": "adv",
+   "def": "Directly facing each other; front towards front.",
+   "ex": "The tracks were head-on until the avoiding turn.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s226",
+   "term": "sequence",
+   "pos": "n",
+   "def": "The order in which aircraft are arranged, especially for approach.",
+   "ex": "You are number three in the approach sequence.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s227",
+   "term": "interval",
+   "pos": "n",
+   "def": "The time or distance between two events or aircraft.",
+   "ex": "Apply a two-minute interval between departures.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s228",
+   "term": "established",
+   "pos": "adj",
+   "def": "Flying accurately on the required track, localizer or procedure.",
+   "ex": "Report established on the localizer runway 12.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s229",
+   "term": "overhead",
+   "pos": "adv",
+   "def": "Directly above a point or place.",
+   "ex": "The formation will route overhead the field at FL80.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s230",
+   "term": "give way",
+   "pos": "phrase",
+   "def": "To let another aircraft or vehicle pass first.",
+   "ex": "The helicopter will give way to the aircraft on final.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s231",
+   "term": "top of descent",
+   "pos": "n",
+   "def": "The point where an aircraft leaves its cruising level and starts down.",
+   "ex": "The crew prefers to stay at cruise until the top of descent.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s232",
+   "term": "step climb",
+   "pos": "n",
+   "def": "A series of climbs to higher levels as the aircraft becomes lighter on fuel.",
+   "ex": "The heavy jet requested a step climb towards FL380.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s233",
+   "term": "profile",
+   "pos": "n",
+   "def": "The planned vertical path of a flight.",
+   "ex": "The early descent put the aircraft below its normal profile.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s234",
+   "term": "handoff",
+   "pos": "n",
+   "def": "The transfer of radar identification and communications of an aircraft from one controller to the next.",
+   "ex": "The handoff to the next sector was completed before the boundary.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s235",
+   "term": "point out",
+   "pos": "n",
+   "def": "A US coordination action in which radar identification is transferred to another controller without transferring communications.",
+   "ex": "The adjacent sector approved a point out for the crossing traffic.",
+   "cat": "NAV",
+   "lvl": 3
+  },
+  {
+   "id": "s236",
+   "term": "visual",
+   "pos": "adj",
+   "def": "Done by looking outside rather than by using instruments.",
+   "ex": "The crew requested a visual approach to runway 30.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s237",
+   "term": "RVR",
+   "pos": "n",
+   "def": "Runway Visual Range — the distance a pilot can see along the runway, measured by instruments.",
+   "ex": "The RVR dropped below the approach minimum.",
+   "cat": "WX",
+   "lvl": 2
+  },
+  {
+   "id": "s238",
+   "term": "hazardous materials",
+   "pos": "n",
+   "def": "Substances that are dangerous to transport, such as chemicals or explosives (also called dangerous goods).",
+   "ex": "The freighter is carrying hazardous materials on the main deck.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s239",
+   "term": "downwind",
+   "pos": "n",
+   "def": "The leg of the traffic circuit flown parallel to the runway, opposite to the landing direction.",
+   "ex": "Extend the downwind leg, traffic is on a five-mile final.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s240",
+   "term": "extend",
+   "pos": "v",
+   "def": "To make longer, or to move a surface or the landing gear out into position.",
+   "ex": "The crew will extend the landing gear early because of the hydraulic problem.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s241",
+   "term": "manual",
+   "pos": "adj",
+   "def": "Operated by hand or by a person rather than automatically; also, a book of instructions.",
+   "ex": "After the autopilot failure the crew continued under manual control.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s242",
+   "term": "headquarters",
+   "pos": "n",
+   "def": "The main office of an organization, where it is managed from.",
+   "ex": "The incident report was forwarded to headquarters.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s243",
+   "term": "landing gear",
+   "pos": "n",
+   "def": "The wheels and their supporting structure that an aircraft uses on the ground.",
+   "ex": "The landing gear failed to lock down and the crew is troubleshooting.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s244",
+   "term": "fuel dump",
+   "pos": "n",
+   "def": "The deliberate release of fuel in flight to reduce landing weight (also called fuel jettison).",
+   "ex": "The fuel dump will take place over the sea at FL120.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s245",
+   "term": "circuit",
+   "pos": "n",
+   "def": "The standard rectangular pattern flown around an aerodrome for takeoff and landing training.",
+   "ex": "The trainee will fly one more circuit before landing.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s246",
+   "term": "release",
+   "pos": "n",
+   "def": "Permission given to another unit or to an aircraft to act, such as a departure release or a release for climb.",
+   "ex": "The military sector approved a release for further climb.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s247",
+   "term": "flow control",
+   "pos": "n",
+   "def": "Measures that limit the number of flights in a period to prevent overload.",
+   "ex": "Departures to Europe are delayed by flow control this morning.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s248",
+   "term": "slot",
+   "pos": "n",
+   "def": "A time window in which a flight must depart, issued by flow management.",
+   "ex": "The flight will miss its slot unless it departs within ten minutes.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s249",
+   "term": "blind",
+   "pos": "adv",
+   "def": "Transmitting without knowing whether anyone receives you.",
+   "ex": "After the radio failure the crew transmitted blind on the emergency frequency.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s250",
+   "term": "bingo",
+   "pos": "n",
+   "def": "A military term for the fuel level at which an aircraft must leave its task and return to base.",
+   "ex": "The fighters will leave the area when they reach bingo fuel.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s251",
+   "term": "turnaround",
+   "pos": "n",
+   "def": "The time an aircraft spends on the ground between arrival and the next departure.",
+   "ex": "A quick turnaround of forty minutes is planned in Larnaca.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s252",
+   "term": "roster",
+   "pos": "n",
+   "def": "A list showing who works on which days and shifts.",
+   "ex": "The December roster will be published next week.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s253",
+   "term": "debrief",
+   "pos": "n",
+   "def": "A short meeting after an event or training session to review what happened.",
+   "ex": "The instructor held a short debrief after the simulator session.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s254",
+   "term": "handover",
+   "pos": "n",
+   "def": "The passing of a working position, with all relevant information, from one person to the next.",
+   "ex": "Give a full handover before leaving the position.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s255",
+   "term": "proficiency",
+   "pos": "n",
+   "def": "A high level of skill, especially one measured in a test.",
+   "ex": "Controllers must pass a language proficiency check every few years.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s256",
+   "term": "refresher",
+   "pos": "n",
+   "def": "Training that renews and updates knowledge or skills a person already has.",
+   "ex": "A refresher is scheduled in the simulator next month.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s257",
+   "term": "currency",
+   "pos": "n",
+   "def": "The state of having practised a skill recently enough to remain qualified.",
+   "ex": "The controller lost currency on the sector after a long absence.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s258",
+   "term": "hypoxia",
+   "pos": "n",
+   "def": "A dangerous lack of oxygen in the body, usually at high altitude.",
+   "ex": "The crew suspected hypoxia and started an emergency descent.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s259",
+   "term": "incapacitation",
+   "pos": "n",
+   "def": "A state in which a person suddenly becomes unable to perform their duties.",
+   "ex": "The first officer declared an emergency after the captain's incapacitation.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s260",
+   "term": "vertigo",
+   "pos": "n",
+   "def": "A false sensation of spinning or movement; loss of balance.",
+   "ex": "The pilot reported vertigo after flying into cloud.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s261",
+   "term": "disorientation",
+   "pos": "n",
+   "def": "The state of not knowing your position or which way is up.",
+   "ex": "Spatial disorientation at night is a known cause of accidents.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s262",
+   "term": "hyperventilation",
+   "pos": "n",
+   "def": "Breathing too fast, often because of stress, causing dizziness.",
+   "ex": "A panicking passenger showed signs of hyperventilation.",
+   "cat": "EMRG",
+   "lvl": 3
+  },
+  {
+   "id": "s263",
+   "term": "airsickness",
+   "pos": "n",
+   "def": "Nausea caused by the motion of flight.",
+   "ex": "Several passengers suffered airsickness in the severe turbulence.",
+   "cat": "EMRG",
+   "lvl": 1
+  },
+  {
+   "id": "s264",
+   "term": "nausea",
+   "pos": "n",
+   "def": "The feeling that you are about to vomit.",
+   "ex": "The passenger complained of nausea and chest pain.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s265",
+   "term": "allergic",
+   "pos": "adj",
+   "def": "Having a bad physical reaction to a substance such as food or medicine.",
+   "ex": "A passenger is having a severe allergic reaction to peanuts.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s266",
+   "term": "diabetic",
+   "pos": "adj",
+   "def": "Related to diabetes, the condition of not being able to control blood sugar.",
+   "ex": "A diabetic passenger on board requires medical assistance on arrival.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s267",
+   "term": "collapse",
+   "pos": "v",
+   "def": "To fall down suddenly because of illness or weakness.",
+   "ex": "A cabin crew member saw the passenger collapse in the aisle.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s268",
+   "term": "labour",
+   "pos": "n",
+   "def": "The process of giving birth.",
+   "ex": "A passenger has gone into labour and the crew request priority.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s269",
+   "term": "defibrillator",
+   "pos": "n",
+   "def": "A device that gives an electric shock to restart the heart.",
+   "ex": "The cabin crew used the onboard defibrillator.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s270",
+   "term": "fatigue",
+   "pos": "n",
+   "def": "Extreme tiredness that reduces performance; in engineering, weakening of metal caused by repeated stress.",
+   "ex": "Crew fatigue was a factor in the missed radio calls.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s271",
+   "term": "startle",
+   "pos": "n",
+   "def": "A sudden shock reaction that briefly impairs a person's performance.",
+   "ex": "The loud bang caused a startle response in the cockpit.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s272",
+   "term": "complacency",
+   "pos": "n",
+   "def": "A false feeling of safety that makes a person less careful.",
+   "ex": "Routine traffic can lead to complacency on quiet shifts.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s273",
+   "term": "awareness",
+   "pos": "n",
+   "def": "Knowing and understanding what is happening around you.",
+   "ex": "The distraction reduced the crew's awareness of the descent rate.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s274",
+   "term": "refuel",
+   "pos": "v",
+   "def": "To fill an aircraft with fuel.",
+   "ex": "The aircraft will refuel during the short turnaround.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s275",
+   "term": "chocks",
+   "pos": "n",
+   "def": "Blocks placed against the wheels to stop the aircraft from moving.",
+   "ex": "The ground crew removed the chocks before pushback.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s276",
+   "term": "tug",
+   "pos": "n",
+   "def": "A small, powerful vehicle used to push or pull aircraft.",
+   "ex": "The tug is connected and ready for pushback.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s277",
+   "term": "ramp",
+   "pos": "n",
+   "def": "The US word for the apron, where aircraft park and are serviced.",
+   "ex": "The ramp is congested during the morning departure wave.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s278",
+   "term": "gate",
+   "pos": "n",
+   "def": "A numbered position at the terminal where passengers board the aircraft.",
+   "ex": "The flight is holding short because its gate is still occupied.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s279",
+   "term": "inspection",
+   "pos": "n",
+   "def": "A careful check of equipment or an area.",
+   "ex": "The runway will close for a routine inspection at midnight.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s280",
+   "term": "friction",
+   "pos": "n",
+   "def": "The force that resists sliding between two surfaces.",
+   "ex": "A friction test will be carried out on the wet runway.",
+   "cat": "GND",
+   "lvl": 3
+  },
+  {
+   "id": "s281",
+   "term": "contamination",
+   "pos": "n",
+   "def": "The presence of unwanted substances, such as snow or water on a runway.",
+   "ex": "Braking action is poor due to runway contamination.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s282",
+   "term": "standing water",
+   "pos": "n",
+   "def": "A layer of water lying on the runway surface.",
+   "ex": "Standing water is reported on the last third of the runway.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s283",
+   "term": "wildlife",
+   "pos": "n",
+   "def": "Wild animals, which can be a hazard near runways.",
+   "ex": "Wildlife activity was reported near the threshold.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s284",
+   "term": "work in progress",
+   "pos": "phrase",
+   "def": "Construction or maintenance being carried out, for example on the movement area.",
+   "ex": "Taxiway B is closed due to work in progress.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s285",
+   "term": "displaced",
+   "pos": "adj",
+   "def": "Moved from the normal position; a displaced threshold starts further down the runway.",
+   "ex": "Expect a displaced threshold due to the work at the runway end.",
+   "cat": "GND",
+   "lvl": 3
+  },
+  {
+   "id": "s286",
+   "term": "aerodrome",
+   "pos": "n",
+   "def": "Any defined area used for aircraft takeoff, landing and movement; the official ICAO word for an airfield.",
+   "ex": "The aerodrome is closed at night except for emergencies.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s287",
+   "term": "elevation",
+   "pos": "n",
+   "def": "The height of a point on the ground, such as an aerodrome, above sea level.",
+   "ex": "The aerodrome elevation is 135 feet.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s288",
+   "term": "traffic",
+   "pos": "n",
+   "def": "Aircraft that are flying or moving, especially those relevant to your position.",
+   "ex": "There is crossing traffic two thousand feet above.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s289",
+   "term": "TCAS",
+   "pos": "n",
+   "def": "Traffic Collision Avoidance System — onboard equipment that warns pilots of nearby aircraft and can command a climb or descent.",
+   "ex": "The crew is following a TCAS resolution advisory.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s290",
+   "term": "identification",
+   "pos": "n",
+   "def": "Confirming who or what something is, such as matching a radar target to an aircraft.",
+   "ex": "Radar identification was established after the ident.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s291",
+   "term": "proximity",
+   "pos": "n",
+   "def": "Closeness in distance to something.",
+   "ex": "The alert was triggered by the proximity of the two targets.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s292",
+   "term": "airway",
+   "pos": "n",
+   "def": "A designated route in the sky connecting waypoints and navigation aids.",
+   "ex": "The military zone is active five miles west of the airway.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s293",
+   "term": "waypoint",
+   "pos": "n",
+   "def": "A named geographical point used to define a route.",
+   "ex": "Proceed direct to the next waypoint.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s294",
+   "term": "assign",
+   "pos": "v",
+   "def": "To give something officially, such as a code, level or task.",
+   "ex": "Assign FL340 to the northbound flight.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s295",
+   "term": "broadcast",
+   "pos": "n",
+   "def": "A transmission sent to all stations, not to one specific receiver.",
+   "ex": "Aircraft in the area heard the broadcast on the emergency frequency.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s296",
+   "term": "compulsory",
+   "pos": "adj",
+   "def": "Required by the rules; something that must be done.",
+   "ex": "Report over the compulsory reporting point at the FIR boundary.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s297",
+   "term": "datalink",
+   "pos": "n",
+   "def": "A system that exchanges digital messages between aircraft and the ground instead of voice.",
+   "ex": "The clearance was sent by datalink instead of voice.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s298",
+   "term": "discrete",
+   "pos": "adj",
+   "def": "Separate and individually assigned, such as a transponder code for one aircraft.",
+   "ex": "Assign a discrete code to the VFR flight.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s299",
+   "term": "estimated",
+   "pos": "adj",
+   "def": "Calculated approximately, not measured exactly.",
+   "ex": "The estimated time over the boundary is 1425.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s300",
+   "term": "FIR",
+   "pos": "n",
+   "def": "Flight Information Region — a large volume of airspace in which flight information and alerting services are provided.",
+   "ex": "The flight will enter the Nicosia FIR at time 40.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s301",
+   "term": "visibility",
+   "pos": "n",
+   "def": "The distance you can see, reported in metres or kilometres.",
+   "ex": "Visibility has improved to ten kilometres.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s302",
+   "term": "communication",
+   "pos": "n",
+   "def": "The exchange of information between people or stations.",
+   "ex": "All communication with the aircraft was lost over the sea.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s303",
+   "term": "heading",
+   "pos": "n",
+   "def": "The direction the aircraft's nose is pointing, in degrees.",
+   "ex": "The aircraft is maintaining a heading of 270 degrees.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s304",
+   "term": "vector",
+   "pos": "n",
+   "def": "An instruction giving a heading to fly, used to guide an aircraft by radar.",
+   "ex": "The controller issued a vector around the weather.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s305",
+   "term": "ident",
+   "pos": "n",
+   "def": "A transponder function that briefly highlights the aircraft on the radar display.",
+   "ex": "Ask the pilot to squawk ident.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s306",
+   "term": "precision",
+   "pos": "n",
+   "def": "Being exact and accurate; a precision approach gives both lateral and vertical guidance.",
+   "ex": "Runway 12 is equipped for precision approaches.",
+   "cat": "NAV",
+   "lvl": 2
+  },
+  {
+   "id": "s307",
+   "term": "threshold",
+   "pos": "n",
+   "def": "The beginning of the part of the runway available for landing.",
+   "ex": "The glider landed short of the threshold.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s308",
+   "term": "touchdown",
+   "pos": "n",
+   "def": "The moment the aircraft's wheels touch the runway.",
+   "ex": "A smooth touchdown was reported despite the gusty crosswind.",
+   "cat": "MOV",
+   "lvl": 1
+  },
+  {
+   "id": "s309",
+   "term": "avoidance",
+   "pos": "n",
+   "def": "The act of keeping away from something, such as weather or traffic.",
+   "ex": "The crew requested a turn for weather avoidance.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s310",
+   "term": "unlawful interference",
+   "pos": "n",
+   "def": "The formal term for any illegal act that threatens the safety of an aircraft, such as hijacking or sabotage.",
+   "ex": "The transponder code 7500 indicates unlawful interference.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s311",
+   "term": "ADS-B",
+   "pos": "n",
+   "def": "Automatic Dependent Surveillance–Broadcast — technology in which aircraft automatically transmit their position for surveillance.",
+   "ex": "The light aircraft is visible only through ADS-B.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s312",
+   "term": "reduce",
+   "pos": "v",
+   "def": "To make smaller in amount, size or speed.",
+   "ex": "Reduce speed to 250 knots for sequencing.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s313",
+   "term": "increase",
+   "pos": "v",
+   "def": "To make larger in amount, size or speed.",
+   "ex": "Increase your rate of climb until passing FL200.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s314",
+   "term": "maintain",
+   "pos": "v",
+   "def": "To keep something at the same level or state.",
+   "ex": "Maintain the present heading until advised.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s315",
+   "term": "resume",
+   "pos": "v",
+   "def": "To start again after a pause or interruption.",
+   "ex": "Resume own navigation direct to the exit fix.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s316",
+   "term": "proceed",
+   "pos": "v",
+   "def": "To continue or go forward, especially towards a place.",
+   "ex": "After the delay the flight may proceed on its planned route.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s317",
+   "term": "remain",
+   "pos": "v",
+   "def": "To stay in the same place or condition.",
+   "ex": "Remain outside controlled airspace until further advised.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s318",
+   "term": "report",
+   "pos": "v",
+   "def": "To give information about something, especially when reaching a point or level.",
+   "ex": "Report reaching FL240.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s319",
+   "term": "advise",
+   "pos": "v",
+   "def": "To inform or tell someone, especially in radio messages.",
+   "ex": "Advise when ready to copy the new route.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s320",
+   "term": "acknowledge",
+   "pos": "v",
+   "def": "To confirm that you have received and understood a message.",
+   "ex": "Acknowledge the amended clearance with a full readback.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s321",
+   "term": "monitor",
+   "pos": "v",
+   "def": "To listen to a frequency or watch something continuously, without transmitting.",
+   "ex": "Monitor the tower frequency, do not call.",
+   "cat": "COM",
+   "lvl": 1
+  },
+  {
+   "id": "s322",
+   "term": "verify",
+   "pos": "v",
+   "def": "To check and confirm that something is correct.",
+   "ex": "Verify the cleared level with the pilot.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s323",
+   "term": "recycle",
+   "pos": "v",
+   "def": "To switch equipment off and on again to reset it.",
+   "ex": "Ask the pilot to recycle the transponder.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s324",
+   "term": "terminate",
+   "pos": "v",
+   "def": "To end something completely.",
+   "ex": "The radar service will terminate at the boundary.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s325",
+   "term": "commence",
+   "pos": "v",
+   "def": "To begin; a formal word for starting.",
+   "ex": "The runway works will commence after the last departure.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s326",
+   "term": "until further notice",
+   "pos": "phrase",
+   "def": "From now on, with no end time given yet.",
+   "ex": "The airspace is closed until further notice.",
+   "cat": "GEN",
+   "lvl": 2
+  },
+  {
+   "id": "s327",
+   "term": "microburst",
+   "pos": "n",
+   "def": "A small, intense downdraft that spreads out near the ground, extremely dangerous on approach and departure.",
+   "ex": "The aircraft went around after a microburst alert on final.",
+   "cat": "WX",
+   "lvl": 3
+  },
+  {
+   "id": "s328",
+   "term": "moderate",
+   "pos": "adj",
+   "def": "Medium in strength; between light and severe on reporting scales.",
+   "ex": "Moderate turbulence was reported between FL180 and FL240.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s329",
+   "term": "severe",
+   "pos": "adj",
+   "def": "Very strong or dangerous in intensity.",
+   "ex": "Severe turbulence injured two cabin crew members.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s330",
+   "term": "turbulence",
+   "pos": "n",
+   "def": "Irregular, rough movement of air that shakes the aircraft.",
+   "ex": "The crew requested a level change due to continuous turbulence.",
+   "cat": "WX",
+   "lvl": 1
+  },
+  {
+   "id": "s331",
+   "term": "flight controls",
+   "pos": "n",
+   "def": "The surfaces and systems used to steer the aircraft, such as ailerons, elevator and rudder.",
+   "ex": "The crew reported a problem with the flight controls.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s332",
+   "term": "galley",
+   "pos": "n",
+   "def": "The kitchen area of an aircraft.",
+   "ex": "Smoke was reported coming from the aft galley.",
+   "cat": "ACFT",
+   "lvl": 1
+  },
+  {
+   "id": "s333",
+   "term": "leading edge flaps",
+   "pos": "n",
+   "def": "Hinged surfaces on the front edge of the wing that give more lift at low speed, similar in purpose to slats.",
+   "ex": "The leading edge flaps failed to retract after departure.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s334",
+   "term": "stabilizer",
+   "pos": "n",
+   "def": "The fixed horizontal or vertical surface of the tail that keeps the aircraft steady.",
+   "ex": "A stabilizer trim problem forced the crew to return.",
+   "cat": "ACFT",
+   "lvl": 2
+  },
+  {
+   "id": "s335",
+   "term": "controllability",
+   "pos": "n",
+   "def": "How well an aircraft responds to and can be controlled by the pilot.",
+   "ex": "After the trim failure the crew carried out a controllability check.",
+   "cat": "ACFT",
+   "lvl": 3
+  },
+  {
+   "id": "s336",
+   "term": "redundancy",
+   "pos": "n",
+   "def": "Having backup systems so that a single failure does not stop the operation.",
+   "ex": "The aircraft lost one hydraulic system but redundancy kept the controls working.",
+   "cat": "GEN",
+   "lvl": 3
+  },
+  {
+   "id": "s337",
+   "term": "lateral",
+   "pos": "adj",
+   "def": "Relating to sideways direction or movement.",
+   "ex": "Apply lateral separation until the climb is approved.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s338",
+   "term": "vertical",
+   "pos": "adj",
+   "def": "Relating to up-and-down direction or movement.",
+   "ex": "Maintain vertical separation of 2,000 feet above FL410.",
+   "cat": "NAV",
+   "lvl": 1
+  },
+  {
+   "id": "s339",
+   "term": "braking action",
+   "pos": "n",
+   "def": "How well the wheels can grip and slow the aircraft on the runway, reported as good, medium or poor.",
+   "ex": "The tower requested a braking action report from the landing traffic.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s340",
+   "term": "directional control",
+   "pos": "n",
+   "def": "The ability to keep the aircraft pointing and moving in the intended direction, especially on the runway.",
+   "ex": "The crew lost directional control after the tyre burst on landing.",
+   "cat": "GND",
+   "lvl": 2
+  },
+  {
+   "id": "s341",
+   "term": "extended",
+   "pos": "adj",
+   "def": "Made longer than normal, such as an extended downwind or final.",
+   "ex": "Expect an extended downwind due to the departure sequence.",
+   "cat": "MOV",
+   "lvl": 2
+  },
+  {
+   "id": "s342",
+   "term": "operator",
+   "pos": "n",
+   "def": "The company or organization that operates the aircraft, such as an airline.",
+   "ex": "The operator requested priority handling for the delayed flight.",
+   "cat": "GEN",
+   "lvl": 1
+  },
+  {
+   "id": "s343",
+   "term": "jamming",
+   "pos": "n",
+   "def": "Deliberate transmission of interference to block radio or navigation signals.",
+   "ex": "GPS jamming was reported along the northern airway.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s344",
+   "term": "spoofing",
+   "pos": "n",
+   "def": "Sending false signals that pretend to be real ones, causing wrong position or identity information.",
+   "ex": "GPS spoofing caused several aircraft to show false positions.",
+   "cat": "COM",
+   "lvl": 2
+  },
+  {
+   "id": "s345",
+   "term": "debris",
+   "pos": "n",
+   "def": "Scattered pieces of broken material or rubbish.",
+   "ex": "Debris from the burst tyre was found on the runway.",
+   "cat": "GND",
+   "lvl": 1
+  },
+  {
+   "id": "s346",
+   "term": "dangerous goods",
+   "pos": "n",
+   "def": "The ICAO term for articles or substances that can pose a risk when transported by air.",
+   "ex": "The cargo manifest lists dangerous goods in the forward hold.",
+   "cat": "EMRG",
+   "lvl": 2
+  },
+  {
+   "id": "s347",
+   "term": "UN number",
+   "pos": "n",
+   "def": "A four-digit code that identifies a hazardous substance in transport, assigned by the United Nations.",
+   "ex": "The fire services asked for the UN number of the spilled chemical.",
+   "cat": "EMRG",
+   "lvl": 3
+  }
+ ],
+ "updatedAt": "2026-07-09T07:10:02.608Z"
+}

@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>ACCNGLISH — Aviation English Vocabulary Trainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0E1721; --panel:#16222E; --panel2:#1D2C3A; --line:#2A3B4A;
+  --strip:#F1ECDC; --strip-line:#D9D2BC; --ink:#20293100; --strip-ink:#232B33; --strip-dim:#6E7468;
+  --text:#E8EDF2; --dim:#8FA1B0;
+  --amber:#FFB53F; --green:#3FBF9B; --red:#E4572E; --blue:#58B4E8;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{height:100%}
+body{
+  min-height:100%;background:var(--bg);color:var(--text);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;
+  -webkit-overflow-scrolling:touch;
+  background-image:
+    linear-gradient(rgba(88,180,232,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(88,180,232,.045) 1px, transparent 1px);
+  background-size:44px 44px;
+  transform:translateZ(0);
+}
+.wrap{max-width:880px;margin:0 auto;padding:24px 20px 64px}
+button{font-family:inherit;cursor:pointer;border:none;min-height:44px}
+
+/* ---------- header ---------- */
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.brand .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase}
+.brand h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:46px;line-height:1;letter-spacing:.04em;color:var(--text)}
+.brand h1 span{color:var(--amber)}
+.brand .sub{font-size:13px;color:var(--dim);margin-top:2px}
+.hright{display:flex;align-items:center;gap:10px}
+.bankstat{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--dim);text-align:right;line-height:1.45}
+.bankstat b{color:var(--green);font-weight:600}
+.bankstat.offline b{color:var(--amber)}
+.gear{background:var(--panel);border:1px solid var(--line);color:var(--dim);width:44px;height:44px;border-radius:10px;font-size:19px}
+.gear:hover{color:var(--amber);border-color:var(--amber)}
+
+/* ---------- filter bar ---------- */
+.filters{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:18px}
+.filters .flab{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:500;display:flex;align-items:center;gap:7px}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.chip.on{background:#243546;color:var(--text);border-color:var(--amber)}
+.lvlrow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.lvl{background:var(--panel2);border:1px solid var(--line);color:var(--dim);border-radius:8px;padding:8px 14px;font-size:13px}
+.lvl.on{color:var(--bg);background:var(--amber);border-color:var(--amber);font-weight:600}
+.fcount{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--dim);margin-top:12px}
+.fcount b{color:var(--text)}
+
+/* ---------- home mode grid ---------- */
+.modes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.mode{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 18px;text-align:left;color:var(--text);transition:border-color .15s, transform .15s}
+.mode:hover{border-color:var(--amber);transform:translateY(-2px)}
+.mode .glyph{font-size:24px;margin-bottom:10px;display:block}
+.mode h3{font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+.mode p{font-size:13px;color:var(--dim);margin-top:4px}
+.mode.wide{grid-column:1 / -1}
+
+/* ---------- game shell ---------- */
+.view{display:none}
+.view.active{display:block}
+.gamebar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.back{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:10px;padding:0 16px;font-size:14px}
+.back:hover{color:var(--text)}
+.gtitle{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.gprog{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--dim)}
+.notice{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;color:var(--dim);font-size:14px}
+
+/* ---------- flight strip (signature element) ---------- */
+.strip{
+  position:relative;background:var(--strip);color:var(--strip-ink);
+  border-radius:6px;padding:16px 18px 16px 26px;
+  box-shadow:0 3px 0 rgba(0,0,0,.35);
+  background-image:repeating-linear-gradient(transparent,transparent 27px,var(--strip-line) 27px,var(--strip-line) 28px);
+}
+.strip::before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;border-radius:6px 0 0 6px;background:var(--sc,var(--dim))}
+.strip .s-term{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:20px;letter-spacing:.02em}
+.strip .s-pos{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--strip-dim);margin-left:8px}
+.strip .s-def{font-size:14.5px;margin-top:6px;line-height:1.5}
+.strip .s-ex{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--strip-dim);margin-top:8px;line-height:1.55}
+.strip .s-meta{position:absolute;top:10px;right:12px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;color:var(--strip-dim);text-transform:uppercase}
+
+/* ---------- flashcards ---------- */
+.fcstage{perspective:1200px;margin-bottom:16px}
+.fcard{position:relative;width:100%;min-height:230px;transform-style:preserve-3d;transition:transform .45s;cursor:pointer}
+.fcard.flipped{transform:rotateX(180deg)}
+.fface{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center}
+.fface.backf{transform:rotateX(180deg)}
+.fface .strip{min-height:230px;display:flex;flex-direction:column;justify-content:center}
+.fc-big{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:34px;text-align:center;letter-spacing:.02em}
+.fc-pos{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--strip-dim);margin-top:6px}
+.fc-hint{text-align:center;font-size:12px;color:var(--strip-dim);margin-top:18px;letter-spacing:.1em;text-transform:uppercase}
+.fcbtns{display:flex;gap:12px}
+.fcbtns button{flex:1;border-radius:12px;font-size:16px;font-weight:600;padding:14px}
+.b-again{background:#3A2A22;color:var(--red);border:1px solid var(--red)}
+.b-got{background:#1E3A32;color:var(--green);border:1px solid var(--green)}
+@media (prefers-reduced-motion: reduce){ .fcard{transition:none} }
+
+/* ---------- shared question / options ---------- */
+.qbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.qask{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.qmain{font-size:19px;line-height:1.55}
+.qmain .gapblank{display:inline-block;min-width:110px;border-bottom:2px solid var(--amber);color:var(--amber);text-align:center;font-family:'IBM Plex Mono',monospace;font-weight:600}
+.qterm{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:28px}
+.opts{display:grid;gap:10px}
+.opt{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:14px 16px;text-align:left;font-size:15px;line-height:1.45}
+.opt:hover{border-color:var(--blue)}
+.opt.correct{background:#1E3A32;border-color:var(--green);color:#CFF3E6}
+.opt.wrong{background:#3A241D;border-color:var(--red);color:#F6C9B8}
+.opt:disabled{cursor:default}
+.nextbar{margin-top:16px;display:flex;justify-content:flex-end}
+.b-next{background:var(--amber);color:#20180A;border-radius:12px;padding:12px 26px;font-size:15px;font-weight:600}
+.b-ghost{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 22px;font-size:15px}
+.feedback{margin-top:14px;font-size:14px;color:var(--dim);display:none}
+.feedback b{color:var(--text)}
+
+/* ---------- match ---------- */
+.mgrid{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.mcol{display:grid;gap:10px;align-content:start}
+.mbtn{border-radius:10px;padding:12px;font-size:14px;line-height:1.4;text-align:left;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.mbtn.term{font-family:'IBM Plex Mono',monospace;font-weight:600}
+.mbtn.sel{border-color:var(--amber);background:#2A3346}
+.mbtn.done{opacity:.28;pointer-events:none;border-color:var(--green)}
+.mbtn.bad{border-color:var(--red);background:#3A241D}
+
+/* ---------- results ---------- */
+.result{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center}
+.result .big{font-family:'Barlow Condensed',sans-serif;font-size:56px;font-weight:700;color:var(--amber);line-height:1}
+.result .rsub{color:var(--dim);font-size:14px;margin-top:6px}
+.result .wronglist{text-align:left;margin-top:18px;display:grid;gap:8px}
+.result .wronglist .strip{padding-top:12px;padding-bottom:12px}
+.rbtns{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+
+/* ---------- dictionary ---------- */
+.dictsearch{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:13px 16px;font-size:15px;font-family:inherit;margin-bottom:14px}
+.dictsearch:focus{outline:none;border-color:var(--amber)}
+.dictlist{display:grid;gap:10px}
+
+/* ---------- admin ---------- */
+.abar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.abtn{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 16px;font-size:14px}
+.abtn:hover{border-color:var(--blue)}
+.abtn.primary{background:var(--amber);color:#20180A;border-color:var(--amber);font-weight:600}
+.abtn.danger{color:var(--red);border-color:#5A3428}
+.astatus{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--dim);margin-bottom:14px}
+.astatus b{color:var(--amber)}
+.atable{width:100%;border-collapse:collapse;font-size:13.5px}
+.atable th{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.atable td{padding:9px 8px;border-bottom:1px solid #1E2B37;vertical-align:top}
+.atable .t-term{font-family:'IBM Plex Mono',monospace;font-weight:600;white-space:nowrap}
+.atable .t-cat{font-family:'IBM Plex Mono',monospace;font-size:11px;white-space:nowrap}
+.rowbtn{background:none;border:none;color:var(--dim);font-size:15px;min-height:32px;padding:4px 7px}
+.rowbtn:hover{color:var(--amber)}
+.warnmark{color:var(--amber);cursor:help}
+.modal{position:fixed;inset:0;background:rgba(5,10,15,.78);display:none;align-items:flex-start;justify-content:center;padding:40px 16px;overflow-y:auto;z-index:50}
+.modal.open{display:flex}
+.mpanel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;width:100%;max-width:560px}
+.mpanel h3{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-bottom:14px}
+.field{margin-bottom:12px}
+.field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);margin-bottom:5px}
+.field input,.field textarea,.field select{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 13px;font-size:15px;font-family:inherit}
+.field textarea{min-height:84px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--amber)}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mbtns{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.errtext{color:var(--red);font-size:13px;margin-top:8px;white-space:pre-line}
+.oktext{color:var(--green);font-size:13px;margin-top:8px}
+.importhelp{font-size:12.5px;color:var(--dim);line-height:1.6;margin-bottom:10px}
+.importhelp code{font-family:'IBM Plex Mono',monospace;color:var(--amber);font-size:12px}
+
+/* ---------- mobile ---------- */
+@media (max-width:600px){
+  .wrap{padding:16px 12px 48px}
+  .brand h1{font-size:36px}
+  .modes{grid-template-columns:1fr}
+  .mode{width:100%}
+  .mgrid{grid-template-columns:1fr}
+  .fc-big{font-size:26px}
+  .qmain{font-size:17px}
+  .fcbtns button{padding:13px;font-size:15px}
+  .atable .hidem{display:none}
+  .mrow{grid-template-columns:1fr}
+  .mpanel{padding:18px}
+  header{flex-wrap:wrap}
+}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="eyebrow">ACC North &middot; Training Department</div>
+    <h1><span>ACC</span>NGLISH</h1>
+    <div class="sub">Aviation English Vocabulary Trainer</div>
+  </div>
+  <div class="hright">
+    <div class="bankstat" id="bankstat">loading&hellip;</div>
+    <button class="gear" id="gearbtn" title="Admin" aria-label="Admin panel">&#9881;</button>
+  </div>
+</header>
+
+<!-- ============ HOME ============ -->
+<section class="view active" id="v-home">
+  <div class="filters">
+    <div class="flab">Category</div>
+    <div class="chips" id="catchips"></div>
+    <div class="flab" style="margin-top:14px">Level</div>
+    <div class="lvlrow" id="lvlrow"></div>
+    <div class="fcount" id="fcount"></div>
+  </div>
+  <div class="modes">
+    <button class="mode" data-go="flash"><span class="glyph">&#128196;</span><h3>Flashcards</h3><p>Flip the strip, learn the word. Missed words come back.</p></button>
+    <button class="mode" data-go="quiz"><span class="glyph">&#10003;</span><h3>Quiz</h3><p>10 questions — match words to meanings and back.</p></button>
+    <button class="mode" data-go="gap"><span class="glyph">&#9633;</span><h3>Fill the Gap</h3><p>Complete the missing word in a real transmission context.</p></button>
+    <button class="mode" data-go="match"><span class="glyph">&#8646;</span><h3>Match-Up</h3><p>Pair 6 words with their definitions against the clock.</p></button>
+    <button class="mode wide" data-go="dict"><span class="glyph">&#128214;</span><h3>Dictionary</h3><p>Browse and search the full word bank.</p></button>
+  </div>
+</section>
+
+<!-- ============ FLASHCARDS ============ -->
+<section class="view" id="v-flash">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Flashcards</div>
+    <div class="gprog" id="f-prog"></div>
+  </div>
+  <div id="f-setup">
+    <div class="qbox">
+      <div class="qask">Choose a deck</div>
+      <div class="rbtns" style="justify-content:flex-start">
+        <button class="b-next" id="f-start-all">Full deck</button>
+        <button class="b-ghost" id="f-start-tricky">Tricky words (<span id="f-trickyn">0</span>)</button>
+      </div>
+      <div class="feedback" style="display:block;margin-top:14px">Tricky words are the ones you marked <b>Again</b> at least twice. They are saved on this device only.</div>
+    </div>
+  </div>
+  <div id="f-play" style="display:none">
+    <div class="fcstage">
+      <div class="fcard" id="fcard">
+        <div class="fface"><div class="strip" id="f-front"></div></div>
+        <div class="fface backf"><div class="strip" id="f-back"></div></div>
+      </div>
+    </div>
+    <div class="fcbtns">
+      <button class="b-again" id="f-again">Again</button>
+      <button class="b-got" id="f-got">Got it</button>
+    </div>
+  </div>
+  <div id="f-done" style="display:none"></div>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section class="view" id="v-quiz">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Quiz</div>
+    <div class="gprog" id="q-prog"></div>
+  </div>
+  <div id="q-area"></div>
+</section>
+
+<!-- ============ FILL THE GAP ============ -->
+<section class="view" id="v-gap">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Fill the Gap</div>
+    <div class="gprog" id="g-prog"></div>
+  </div>
+  <div id="g-area"></div>
+</section>
+
+<!-- ============ MATCH ============ -->
+<section class="view" id="v-match">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Match-Up</div>
+    <div class="gprog" id="m-timer">00:00</div>
+  </div>
+  <div id="m-area"></div>
+</section>
+
+<!-- ============ DICTIONARY ============ -->
+<section class="view" id="v-dict">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Dictionary</div>
+    <div class="gprog" id="d-count"></div>
+  </div>
+  <input class="dictsearch" id="d-search" type="search" placeholder="Search a word or definition&hellip;" autocomplete="off">
+  <div class="dictlist" id="d-list"></div>
+</section>
+
+<!-- ============ ADMIN ============ -->
+<section class="view" id="v-admin">
+  <div class="gamebar">
+    <button class="back" data-go="home">&#9666; Menu</button>
+    <div class="gtitle">Word Bank Admin</div>
+    <div class="gprog" id="a-count"></div>
+  </div>
+  <div class="astatus" id="a-status"></div>
+  <div class="abar">
+    <button class="abtn primary" id="a-publish">Download words.json</button>
+    <button class="abtn" id="a-add">+ Add word</button>
+    <button class="abtn" id="a-import">Bulk import</button>
+    <button class="abtn" id="a-export-tsv">Export TSV</button>
+    <button class="abtn" id="a-export-json">Export JSON</button>
+    <button class="abtn danger" id="a-seed">Load starter bank</button>
+  </div>
+  <input class="dictsearch" id="a-search" type="search" placeholder="Filter table&hellip;" autocomplete="off">
+  <div style="overflow-x:auto">
+    <table class="atable">
+      <thead><tr><th>Term</th><th class="hidem">Definition</th><th>Cat</th><th>Lvl</th><th></th></tr></thead>
+      <tbody id="a-tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+</div><!-- /wrap -->
+
+<!-- ============ MODALS ============ -->
+<div class="modal" id="mod-word">
+  <div class="mpanel">
+    <h3 id="w-title">Add word</h3>
+    <div class="mrow">
+      <div class="field"><label>Term</label><input id="w-term"></div>
+      <div class="field"><label>Part of speech</label>
+        <select id="w-pos"><option>n</option><option>v</option><option>adj</option><option>adv</option><option>phrase</option></select>
+      </div>
+    </div>
+    <div class="field"><label>Definition (plain English)</label><textarea id="w-def"></textarea></div>
+    <div class="field"><label>Example sentence (must contain the term &mdash; used by Fill the Gap)</label><textarea id="w-ex"></textarea></div>
+    <div class="mrow">
+      <div class="field"><label>Category</label><select id="w-cat"></select></div>
+      <div class="field"><label>Level</label>
+        <select id="w-lvl"><option value="1">1 &mdash; Core</option><option value="2">2 &mdash; Extended</option><option value="3">3 &mdash; Advanced</option></select>
+      </div>
+    </div>
+    <div class="errtext" id="w-err"></div>
+    <div class="mbtns">
+      <button class="b-ghost" data-close>Cancel</button>
+      <button class="b-next" id="w-save">Save</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="mod-import">
+  <div class="mpanel">
+    <h3>Bulk import</h3>
+    <div class="importhelp">
+      Paste rows copied straight from Excel / Google Sheets (tab-separated), one word per line, columns in this order:<br>
+      <code>term &nbsp;|&nbsp; pos &nbsp;|&nbsp; definition &nbsp;|&nbsp; example &nbsp;|&nbsp; category &nbsp;|&nbsp; level</code><br>
+      Category accepts a code (<code>WX, ACFT, EMRG, GND, MOV, NAV, COM, GEN</code>) or its full name. Level is 1&ndash;3. Missing example/category/level are allowed.
+    </div>
+    <div class="field"><textarea id="imp-text" style="min-height:160px" placeholder="squall&#9;n&#9;A sudden strong wind that lasts minutes&#9;A squall line is moving towards the field&#9;WX&#9;2"></textarea></div>
+    <div class="errtext" id="imp-err"></div>
+    <div class="oktext" id="imp-ok"></div>
+    <div class="mbtns">
+      <button class="b-ghost" data-close>Close</button>
+      <button class="b-next" id="imp-go">Import rows</button>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+/* =====================================================
+   ACCNGLISH — ACC North Training Department
+   ===================================================== */
+/* Fully static: the live bank is the words.json file next to this page. */
+
+const CATS = {
+  WX:  { name:'Weather',              color:'#58B4E8' },
+  ACFT:{ name:'Aircraft & Systems',   color:'#F0A63C' },
+  EMRG:{ name:'Emergency & Medical',  color:'#E4572E' },
+  GND: { name:'Ground Operations',    color:'#8FBF4D' },
+  MOV: { name:'Flight & Manoeuvres',  color:'#B07CE8' },
+  NAV: { name:'Airspace & Navigation',color:'#3FBF9B' },
+  COM: { name:'Radio & Comms',        color:'#E86FA4' },
+  GEN: { name:'General English',      color:'#9AA7B8' }
+};
+
+/* ---------- starter bank (150 words) ----------
+   [term, pos, definition, example, cat, level]   */
+const RAW = [
+/* WEATHER */
+["fog","n","Thick cloud at ground level that greatly reduces visibility.","Departures are suspended because fog has reduced visibility to 200 metres.","WX",1],
+["haze","n","Thin dust or smoke in the air that makes distant objects unclear.","The pilot reported that the field was hard to see in the haze.","WX",1],
+["drizzle","n","Very light rain falling in small drops.","Light drizzle is reported at the field and braking action is good.","WX",1],
+["sleet","n","A mixture of rain and partly melted snow or ice.","Sleet is falling at the aerodrome and the taxiways are slippery.","WX",2],
+["hail","n","Small balls of ice that fall like rain, usually from thunderstorms.","The crew reported hail damage to the radome after crossing the cell.","WX",1],
+["gust","n","A sudden, brief increase in wind speed.","Wind 270 degrees 15 knots with a maximum gust of 30 knots.","WX",1],
+["squall","n","A sudden, strong wind that lasts for minutes, often with heavy rain.","A squall line is moving towards the airfield from the west.","WX",2],
+["overcast","adj","Sky completely covered by cloud (8 oktas).","The field is overcast at 800 feet with light rain.","WX",1],
+["scattered","adj","Describing clouds that cover only part of the sky (3\u20134 oktas).","Expect scattered clouds at 2,500 feet on final.","WX",1],
+["ceiling","n","The height of the lowest cloud layer covering more than half the sky.","The ceiling has dropped below the landing minima.","WX",1],
+["icing","n","Ice forming on the aircraft's surfaces in flight.","The crew requested a lower level due to moderate icing.","WX",1],
+["slush","n","Wet, partly melted snow lying on the ground.","The runway is contaminated with slush and braking action is medium.","WX",2],
+["windshear","n","A sudden change in wind speed or direction over a short distance.","The preceding aircraft reported windshear on short final.","WX",1],
+["downdraft","n","A strong current of air moving downward.","A severe downdraft near the ridge forced the glider to turn back.","WX",2],
+["crosswind","n","Wind blowing across the runway rather than along it.","The crosswind component is close to the company limit.","WX",1],
+["tailwind","n","Wind blowing from behind, in the same direction as the aircraft.","With a strong tailwind the flight arrived twenty minutes early.","WX",1],
+["dissipate","v","To break up and gradually disappear.","The fog is expected to dissipate by mid-morning.","WX",2],
+["embedded","adj","Hidden inside something, such as thunderstorms inside cloud layers.","The forecast warns of embedded thunderstorms along the airway.","WX",2],
+/* AIRCRAFT & SYSTEMS */
+["fuselage","n","The main body of an aircraft, where crew, passengers and cargo are carried.","The bird struck the forward fuselage just below the cockpit.","ACFT",1],
+["empennage","n","The tail section of an aircraft, including the fin and tailplane.","Ground crew found damage to the empennage during the walk-around.","ACFT",3],
+["aileron","n","A control surface on the wing that rolls the aircraft left or right.","The pilot reported a jammed aileron and requested a straight-in approach.","ACFT",2],
+["rudder","n","The control surface on the fin used to turn the aircraft's nose left or right.","After the failure the crew steered with rudder and differential thrust.","ACFT",1],
+["elevator","n","The control surface on the tail used to pitch the nose up or down.","A problem with the elevator trim made the aircraft difficult to control.","ACFT",2],
+["flaps","n","Surfaces on the wing's trailing edge that increase lift for takeoff and landing.","The crew declared a flaps problem and asked for a long final.","ACFT",1],
+["slats","n","Surfaces on the wing's leading edge that extend to give more lift at low speed.","The slats failed to extend, so the approach speed will be higher than normal.","ACFT",2],
+["spoilers","n","Panels on the wing that reduce lift and help slow the aircraft.","The spoilers deployed automatically on touchdown.","ACFT",2],
+["winglet","n","A small vertical surface at the wing tip that reduces drag.","The tug damaged the left winglet during pushback.","ACFT",2],
+["cowling","n","The removable cover around an aircraft engine.","A panel of the engine cowling opened shortly after rotation.","ACFT",3],
+["nosewheel","n","The wheel under the front of the aircraft.","The nosewheel is stuck at ninety degrees and the aircraft cannot taxi.","ACFT",1],
+["windshield","n","The front window of the cockpit.","The crew reported a cracked windshield and requested descent.","ACFT",1],
+["pitot tube","n","A small probe that measures airspeed from air pressure.","A blocked pitot tube caused unreliable speed indications.","ACFT",3],
+["airframe","n","The structure of an aircraft, not including the engines.","The operator reported airframe icing during the climb.","ACFT",2],
+["undercarriage","n","The landing gear of an aircraft (mainly British English).","The undercarriage failed to retract after departure.","ACFT",2],
+["canopy","n","The transparent cover over the cockpit of a light or military aircraft.","The instructor reported that the canopy opened in flight.","ACFT",2],
+["propeller","n","Rotating blades that pull a piston aircraft through the air.","A propeller strike during the landing roll damaged the engine.","ACFT",1],
+["stall","n","A loss of lift caused by too high an angle between the wing and the airflow.","The aircraft entered a stall during the steep turn and lost 500 feet.","ACFT",1],
+["flameout","n","An engine failure in which combustion stops in a jet engine.","The fighter suffered a flameout at high altitude and is gliding towards the field.","ACFT",3],
+["decompression","n","A sudden loss of cabin pressure.","Following the decompression the flight is in an emergency descent.","ACFT",2],
+["pressurization","n","The system that keeps cabin air pressure at a safe level.","A pressurization failure forced the crew to stop the climb at FL100.","ACFT",2],
+["jettison","v","To deliberately drop fuel or cargo from an aircraft to reduce weight.","The crew needs twenty minutes to jettison fuel before landing.","ACFT",2],
+["bird strike","n","A collision between an aircraft and a bird.","After a bird strike on departure the crew is returning to the field.","ACFT",1],
+["reverse thrust","n","Engine power directed forward to slow the aircraft after landing.","One engine's reverse thrust is unserviceable, so the landing distance will increase.","ACFT",2],
+["eject","v","To leave an aircraft in an emergency using an ejection seat.","The pilot was forced to eject and a parachute was seen north of the field.","ACFT",2],
+["afterburner","n","A system that injects fuel into a jet's exhaust for extra thrust.","The fighters will depart with afterburner and climb rapidly.","ACFT",3],
+/* EMERGENCY & MEDICAL */
+["ditching","n","An emergency landing on water.","The crew is preparing for ditching and requests rescue boats.","EMRG",2],
+["evacuate","v","To move all people out of an aircraft or building quickly for safety.","The captain decided to evacuate on the runway via the slides.","EMRG",1],
+["stowaway","n","A person hiding on an aircraft to travel without permission.","Ground staff suspect a stowaway is hiding in the wheel well.","EMRG",2],
+["unruly","adj","Behaving badly and refusing to follow rules or instructions.","The crew reported an unruly passenger disturbing the cabin.","EMRG",2],
+["disruptive","adj","Causing trouble and preventing normal activity from continuing.","A disruptive passenger has been restrained by the cabin crew.","EMRG",2],
+["intoxicated","adj","Strongly affected by alcohol or drugs.","An intoxicated passenger refused to remain seated during the descent.","EMRG",2],
+["unconscious","adj","Not awake and not aware, as if in a deep sleep.","A passenger is unconscious and not responding to the crew.","EMRG",1],
+["cardiac arrest","n","A medical emergency in which the heart stops beating.","A passenger suffered a cardiac arrest and CPR is in progress.","EMRG",2],
+["stroke","n","A sudden medical problem caused by a blocked or burst blood vessel in the brain.","The crew suspect a passenger has had a stroke and request priority landing.","EMRG",2],
+["seizure","n","A sudden attack of uncontrolled shaking, as in epilepsy.","A child on board is having a seizure and a doctor is assisting.","EMRG",2],
+["choke","v","To be unable to breathe because the throat is blocked.","A passenger began to choke on food during the meal service.","EMRG",1],
+["fracture","n","A broken bone.","A member of the cabin crew has a suspected fracture after severe turbulence.","EMRG",2],
+["casualty","n","A person injured or killed in an accident.","Fire services report one casualty with minor burns.","EMRG",2],
+["stretcher","n","A light bed used to carry a sick or injured person.","The passenger will need a stretcher and an ambulance on arrival.","EMRG",1],
+["paramedic","n","A person trained to give emergency medical help.","A paramedic team will meet the aircraft at the stand.","EMRG",1],
+["resuscitate","v","To bring someone back to consciousness, for example with CPR.","The crew are attempting to resuscitate the passenger.","EMRG",3],
+["fumes","n","Smoke or gas with a strong or dangerous smell.","The crew reported fumes in the cockpit and are on oxygen.","EMRG",1],
+["hoax","n","A false alarm or trick meant to deceive people.","Security assess that the threat was probably a hoax.","EMRG",2],
+["forced landing","n","An unplanned landing made because the aircraft cannot stay in the air.","The light aircraft made a forced landing in a field after engine failure.","EMRG",1],
+["precautionary","adj","Done to prevent possible problems before they happen.","The crew elected a precautionary landing because of a burning smell.","EMRG",2],
+["endurance","n","The length of time an aircraft can remain flying with the fuel on board.","The pilot reports endurance of ninety minutes remaining.","EMRG",1],
+["souls","n","In aviation, the total number of people on board an aircraft.","Confirm souls on board and fuel remaining for the fire services.","EMRG",1],
+["distress","n","A condition of being threatened by serious danger and needing immediate help.","A MAYDAY call indicates that the aircraft is in distress.","EMRG",1],
+["urgency","n","A condition concerning safety that needs a quick response, but with no immediate danger.","A PAN PAN call signals urgency rather than distress.","EMRG",1],
+["restrain","v","To hold someone back physically to stop them causing harm.","Cabin crew had to restrain the passenger with the help of two travellers.","EMRG",2],
+/* GROUND OPERATIONS */
+["apron","n","The area of an airport where aircraft park, load and refuel.","The aircraft will be towed from the runway to the apron.","GND",1],
+["stand","n","A marked parking position for an aircraft.","The stand is still occupied, so expect a short delay after landing.","GND",1],
+["pushback","n","Moving an aircraft backwards from the stand with a tug.","The flight is ready for pushback and start-up.","GND",1],
+["tow","v","To pull an aircraft with a vehicle.","A tug will tow the disabled aircraft clear of the runway.","GND",1],
+["marshaller","n","A ground person who guides aircraft into parking positions with hand signals.","Follow the marshaller to stand 12.","GND",2],
+["de-ice","v","To remove ice or snow from an aircraft before departure.","The crew requested to de-ice before departure.","GND",2],
+["backtrack","v","To taxi along the runway in the direction opposite to its use.","The aircraft will backtrack and line up runway 21.","GND",1],
+["vacate","v","To leave a runway, level or area.","Report when you vacate the runway.","GND",1],
+["incursion","n","An unauthorized entry into an area, especially a runway.","A vehicle entering without clearance caused a runway incursion.","GND",2],
+["FOD","n","Foreign Object Debris \u2014 loose objects that can damage aircraft.","The runway is closed for inspection after a report of FOD.","GND",1],
+["jet blast","n","The fast, powerful stream of air behind a jet engine.","Equipment on the apron was blown over by jet blast.","GND",2],
+["disabled","adj","Unable to move or work because of damage or failure.","A disabled aircraft on the taxiway is blocking the exit.","GND",1],
+["overrun","n","Going past the end of the runway during takeoff or landing.","The wet runway contributed to the overrun on landing.","GND",2],
+["skid","v","To slide without control on a slippery surface.","The aircraft began to skid on the icy taxiway.","GND",1],
+["bogged","adj","Stuck in soft or muddy ground.","The aircraft left the taxiway and is bogged in the grass.","GND",3],
+/* FLIGHT & MANOEUVRES */
+["bank","v","To tilt the aircraft's wings to one side in a turn.","The traffic was seen to bank sharply away at the last moment.","MOV",1],
+["pitch","n","The up or down angle of the aircraft's nose.","The crew reported problems controlling the pitch of the aircraft.","MOV",2],
+["yaw","n","Rotation of the aircraft's nose to the left or right.","Loss of the rudder caused an uncontrolled yaw to the left.","MOV",2],
+["drift","v","To be carried slowly off course, usually by the wind.","The balloon continues to drift towards the airway.","MOV",1],
+["glide","v","To fly without engine power, descending gradually.","After the engine failure the aircraft can glide about eight miles.","MOV",1],
+["level off","v","To stop climbing or descending and stay at one altitude.","Instruct the flight to level off at FL240 due to crossing traffic.","MOV",1],
+["overshoot","v","To go past the intended point, such as a runway, level or heading.","The aircraft is likely to overshoot the localizer during the turn.","MOV",2],
+["undershoot","v","To land or arrive short of the intended point.","In the strong headwind the glider may undershoot the field.","MOV",3],
+["veer","v","To change direction suddenly; of wind, to change clockwise.","The aircraft was observed to veer left after touchdown.","MOV",2],
+["plummet","v","To fall very quickly and suddenly.","Radar showed the target plummet several thousand feet in seconds.","MOV",3],
+["soar","v","To fly high or rise quickly, often without engine power.","Gliders use ridge lift to soar along the mountains.","MOV",2],
+["swerve","v","To change direction suddenly, usually to avoid something.","The vehicle had to swerve to avoid the taxiing aircraft.","MOV",2],
+["hover","v","To stay in one place in the air, like a helicopter.","The police helicopter will hover over the stadium at 1,500 feet.","MOV",1],
+["touch-and-go","n","A training landing in which the aircraft lands and immediately takes off again.","The Cessna is cleared for a touch-and-go on runway 29.","MOV",1],
+["buffet","n","Shaking of the aircraft caused by disturbed airflow, often near the stall.","The crew felt heavy buffet as the speed decayed in the turn.","MOV",3],
+/* AIRSPACE & NAVIGATION */
+["divert","v","To change destination and fly to a different aerodrome.","Because of the closed runway the flight will divert to Cyprus.","NAV",1],
+["alternate","n","An aerodrome where a flight can land if landing at the destination is not possible.","The crew request the latest weather at their alternate.","NAV",1],
+["detour","n","A longer route used to avoid a problem area.","Expect a small detour around the active military area.","NAV",2],
+["congestion","n","Overcrowding; too much traffic in one place at one time.","Expect holding due to congestion in the terminal area.","NAV",2],
+["bottleneck","n","A narrow point where flow slows down and queues form.","The single exit taxiway is a bottleneck during peak hours.","NAV",2],
+["adjacent","adj","Next to or very close to something.","Coordinate the level change with the adjacent sector.","NAV",1],
+["corridor","n","A narrow strip of airspace that aircraft must follow.","The flight will cross the border via the agreed corridor.","NAV",1],
+["boundary","n","The line where one area ends and another begins.","Transfer the aircraft before it reaches the sector boundary.","NAV",1],
+["vicinity","n","The area near or around a place.","Gliders are reported operating in the vicinity of the field.","NAV",1],
+["reroute","v","To give a flight a new route.","Storm cells on the airway mean we must reroute several flights.","NAV",2],
+["terrain","n","The land surface and its features, such as mountains and valleys.","The minimum level in that sector is high because of the terrain.","NAV",1],
+["obstruction","n","An object that blocks the way, such as a crane or a mast.","A new crane is listed as an obstruction on the approach path.","NAV",2],
+/* RADIO & COMMS */
+["garbled","adj","Mixed up and impossible to understand (of a message).","The readback was garbled, so ask the pilot to say again.","COM",2],
+["unreadable","adj","Impossible to understand when heard (radio quality 1).","Your transmission is unreadable, try the backup frequency.","COM",1],
+["interference","n","Unwanted signals or noise that disturb radio reception.","There is interference on the frequency from a nearby station.","COM",1],
+["blocked","adj","Covered by another transmission made at the same time.","Your call was blocked, transmit again.","COM",1],
+["broken","adj","Heard with gaps or interruptions (of a transmission).","You are broken and barely readable, check your transmitter.","COM",1],
+["carrier","n","A radio signal transmitted without any voice on it.","An open carrier on the frequency suggests a stuck microphone.","COM",3],
+["relay","v","To pass a message from one station to another.","Ask the preceding flight to relay the clearance.","COM",1],
+["distorted","adj","Changed so that the sound is unclear or unnatural.","Your transmission is distorted and difficult to read.","COM",2],
+["faint","adj","Very weak and difficult to hear or see.","A faint ELT signal was heard on the emergency frequency.","COM",2],
+["simultaneous","adj","Happening at exactly the same time.","Two simultaneous transmissions blocked each other on the frequency.","COM",2],
+/* GENERAL ENGLISH */
+["comply","v","To do what a rule or instruction requires.","The pilot is unable to comply with the crossing restriction.","GEN",1],
+["anticipate","v","To expect something and prepare for it before it happens.","We anticipate a short delay due to the runway change.","GEN",1],
+["ascertain","v","To find out something for certain.","Try to ascertain the pilot's intentions.","GEN",2],
+["notify","v","To officially inform someone about something.","Notify the supervisor of any loss of separation.","GEN",1],
+["malfunction","n","A failure to work correctly.","The crew reported a transponder malfunction.","GEN",1],
+["discrepancy","n","A difference between two things that should be the same.","There is a discrepancy between the flight plan and the clearance.","GEN",2],
+["feasible","adj","Possible and practical to do.","A visual approach is not feasible in the current weather.","GEN",2],
+["imminent","adj","About to happen very soon.","The crew report that fuel exhaustion is imminent.","GEN",2],
+["jeopardize","v","To put something in danger or at risk.","An early descent would jeopardize separation with the crossing traffic.","GEN",3],
+["mitigate","v","To make a risk or problem less severe.","The new procedure is intended to mitigate the risk of level busts.","GEN",2],
+["hamper","v","To make something difficult to do; to slow progress.","Heavy snow continues to hamper the clearing of the runway.","GEN",2],
+["encounter","v","To meet or experience something, often unexpectedly.","The flight expects to encounter moderate turbulence over the coast.","GEN",1],
+["adequate","adj","Good enough or sufficient for a purpose.","Confirm that the remaining fuel is adequate for the holding delay.","GEN",2],
+["exceed","v","To go beyond a limit or amount.","Do not exceed 250 knots below FL100.","GEN",1],
+["promptly","adv","Quickly and without delay.","Vacate the runway promptly, traffic is on four-mile final.","GEN",1],
+["momentarily","adv","For a moment (British English); very soon (American English).","The American crew said they would be airborne momentarily, meaning very soon.","GEN",3],
+["backlog","n","An amount of work waiting to be done.","The ground stop created a backlog of departures.","GEN",2],
+["curfew","n","A period, usually at night, when flights are not permitted.","The flight must land before the night curfew begins.","GEN",2],
+["shortage","n","A situation in which there is not enough of something.","A staff shortage forced the unit to combine sectors.","GEN",1],
+["consecutive","adj","Following one after another without a break.","Three consecutive go-arounds were flown in the fog.","GEN",2],
+["intermittent","adj","Stopping and starting at irregular intervals.","The aircraft's radar label is intermittent due to poor coverage.","GEN",2],
+["erratic","adj","Irregular and unpredictable in movement or behaviour.","The unknown target is flying an erratic track south of the airway.","GEN",2],
+["unresponsive","adj","Not answering or reacting to calls or actions.","The aircraft has been unresponsive to radio calls for ten minutes.","GEN",1],
+["deviate","v","To move away from a planned route or standard.","The flight requests to deviate ten miles right of track to avoid weather.","GEN",1],
+["outage","n","A period when equipment or a service does not work.","A planned radar outage is scheduled for tonight's maintenance.","GEN",1],
+["degraded","adj","Working at a reduced level of quality or performance.","Radar coverage is degraded below FL150 in that area.","GEN",2],
+["spurious","adj","False or fake; appearing real but not genuine.","The warning proved to be spurious and the system was reset.","GEN",3],
+["overdue","adj","Not arrived or not done by the expected time.","The light aircraft is overdue and alerting action has started.","GEN",2],
+["unmanned","adj","Operating without any people on board.","An unmanned aircraft was reported at 2,000 feet near the CTR.","GEN",1],
+/* BATCH 2 — AIRBORNE / IN-FLIGHT */
+["rotation","n","The moment during takeoff when the pilot raises the nose to lift off.","The bird strike occurred just after rotation.","MOV",1],
+["liftoff","n","The moment the aircraft leaves the ground.","The right engine lost power seconds after liftoff.","MOV",1],
+["climb-out","n","The climbing phase immediately after takeoff.","The crew reported a flock of birds during the initial climb-out.","MOV",2],
+["flare","n","The nose-up movement just before touchdown that softens the landing.","A gust of wind lifted the wing during the flare.","MOV",2],
+["abort","v","To stop an action, such as a takeoff, before it is completed.","The crew had to abort the takeoff at high speed.","MOV",1],
+["attitude","n","The position of the aircraft's nose and wings relative to the horizon.","The crew reported an unusual attitude after the autopilot disconnected.","MOV",2],
+["roll","n","Rotation of the aircraft around its nose-to-tail axis.","The aircraft entered an uncommanded roll to the right.","MOV",2],
+["spin","n","A rapid rotation of the aircraft while descending in a stalled condition.","The instructor recovered from the spin at a safe height.","MOV",2],
+["spiral","n","A steep, turning descent with increasing speed.","Radar showed the target in a descending spiral before contact was lost.","MOV",3],
+["dive","n","A steep, fast descent with the nose pointing down.","The fighter made a steep dive towards the training area.","MOV",1],
+["inverted","adj","Flying upside down.","A witness saw the aircraft flying inverted at low level.","MOV",2],
+["aerobatics","n","Spectacular flying manoeuvres such as loops and rolls.","Aerobatics are not permitted in controlled airspace without prior approval.","MOV",2],
+["upset","n","A sudden, unintended loss of the aircraft's normal flying attitude.","Wake turbulence caused an upset shortly after the heavy jet passed.","MOV",3],
+["recover","v","To regain normal, controlled flight after a dangerous situation.","The pilot managed to recover from the stall at 3,000 feet.","MOV",1],
+["oscillate","v","To swing repeatedly back and forth.","The aircraft began to oscillate in pitch during the approach.","MOV",3],
+["evasive","adj","Done to avoid something, especially a collision.","The crew took evasive action to avoid the drone.","MOV",2],
+["vortex","n","A spinning mass of air, such as the flow behind an aircraft's wingtip.","Each wingtip of the heavy jet trails a powerful vortex.","MOV",2],
+["jet stream","n","A narrow band of very strong wind at high altitude.","Eastbound flights picked up 90 knots of tailwind in the jet stream.","WX",2],
+["updraft","n","A strong current of air moving upward.","A powerful updraft lifted the glider two thousand feet.","WX",2],
+["contrail","n","A white line of condensation left in the sky by a high-flying aircraft.","The fighter was visible only by its contrail.","WX",2],
+["thrust","n","The forward force produced by the engines.","The crew reported a loss of thrust on the left engine.","ACFT",1],
+["lift","n","The upward force, created mainly by the wings, that keeps an aircraft flying.","Ice on the wings reduces lift and increases the stall speed.","ACFT",1],
+["drag","n","The air resistance that slows an aircraft down.","The stuck landing gear creates extra drag and increases fuel burn.","ACFT",2],
+["throttle","n","The lever that controls engine power.","The engine did not respond to throttle movement.","ACFT",1],
+["trim","n","A system that removes steady pressure from the flight controls.","A runaway trim forced the crew to fly the aircraft manually.","ACFT",2],
+["vibration","n","A rapid shaking movement.","The crew reported severe vibration from the number two engine.","ACFT",1],
+["surge","n","A violent disturbance of the airflow through a jet engine, often with loud bangs.","Passengers heard bangs consistent with an engine surge.","ACFT",3],
+["overheat","v","To become too hot.","The left engine began to overheat during the climb.","ACFT",1],
+["shut down","v","To switch off an engine or system completely.","The crew elected to shut down the affected engine.","ACFT",1],
+["relight","v","To restart a jet engine in flight.","The crew will attempt to relight the engine at a lower level.","ACFT",3],
+["windmilling","adj","Turning freely in the airflow without engine power.","The propeller was windmilling after the engine failure.","ACFT",3],
+["overspeed","n","Exceeding the maximum allowed speed for the aircraft or one of its systems.","The crew reported a flap overspeed during the descent.","ACFT",3],
+["gauge","n","An instrument that displays a measurement, such as fuel quantity.","The fuel gauge shows less fuel than the flight plan predicted.","ACFT",2],
+["tanker","n","An aircraft that carries fuel to refuel other aircraft in flight.","The tanker is holding in the refuelling area at FL220.","ACFT",2],
+["fuel starvation","n","An engine stoppage caused by fuel not reaching the engine, although fuel is still on board.","Investigators suspect fuel starvation caused by a blocked line.","EMRG",3],
+["fuel exhaustion","n","An engine stoppage caused by running out of fuel completely.","After the long diversion the crew was close to fuel exhaustion.","EMRG",3],
+["belly landing","n","A landing made on the aircraft's underside with the landing gear up.","The crew is preparing for a belly landing after the gear failed to extend.","EMRG",2],
+["brace","v","To press the body into a protective position before an impact.","Passengers were told to brace just before the emergency landing.","EMRG",2],
+["overweight","adj","Heavier than the maximum weight allowed, especially for landing.","The aircraft will land overweight and requires an inspection after arrival.","EMRG",2],
+["intercept","v","To fly to meet another aircraft, or to join a route or signal.","Two fighters were scrambled to intercept the unidentified aircraft.","NAV",2],
+["scramble","v","To take off as quickly as possible, usually for a military interception.","The alert jets can scramble within five minutes.","NAV",2],
+["escort","v","To fly alongside another aircraft to guide or protect it.","The fighters will escort the airliner until it lands.","NAV",2],
+["level bust","n","An unintended deviation from the cleared flight level.","A misheard clearance resulted in a level bust of 600 feet.","NAV",2],
+["near miss","n","An incident in which aircraft pass dangerously close to each other.","Both crews filed reports after the near miss over the beacon.","NAV",1],
+["ferry flight","n","A flight made to move an aircraft to another location, without passengers or cargo.","The aircraft is on a ferry flight to its new operator.","GEN",2],
+["decelerate","v","To slow down.","Expect the traffic to decelerate passing ten thousand feet.","GEN",2],
+/* BATCH 3 — OPERATIONAL / FREQUENCY ENGLISH */
+["approach","n","The phase of flight in which an aircraft descends and manoeuvres towards landing.","The aircraft is cleared for the ILS approach runway 12.","MOV",1],
+["overtake","v","To catch up with and pass another aircraft moving in the same direction.","The jet is faster and will overtake the turboprop before the boundary.","MOV",1],
+["discretion","n","The freedom to decide for yourself when or how to act.","Descend at your discretion and report leaving FL310.","GEN",2],
+["unrestricted","adj","Without any limits or conditions.","Unrestricted climb approved, no crossing traffic.","GEN",2],
+["restriction","n","A rule or condition that limits what can be done.","The crew cannot meet the speed restriction on the arrival.","GEN",1],
+["amended","adj","Changed or corrected, usually in a small way.","An amended clearance will be issued after coordination.","GEN",1],
+["revised","adj","Updated with new information.","Pass a revised estimate for the boundary fix.","GEN",1],
+["pending","adj","Waiting to be decided or completed.","Further climb is pending approval from the military sector.","GEN",2],
+["subject to","phrase","Depending on; only happening if a condition is met.","The direct routing is subject to military activity.","GEN",2],
+["traffic permitting","phrase","Only if the traffic situation allows it.","Expect a higher level in ten minutes, traffic permitting.","GEN",2],
+["workload","n","The amount of work a person has to do.","Combining the sectors doubled the controller's workload.","GEN",1],
+["expedite","v","To do something quickly and without delay.","Expedite the descent, there is crossing traffic above.","GEN",1],
+["suspend","v","To stop something temporarily.","The tower will suspend departures during the runway inspection.","GEN",2],
+["precedence","n","The right to come first; priority in order.","Ambulance flights take precedence over routine traffic.","GEN",3],
+["uninterrupted","adj","Continuing without any stops or breaks.","The procedure allows an uninterrupted descent from cruise to final.","GEN",2],
+["revert","v","To go back to a previous state or method.","If the datalink fails, revert to voice coordination.","GEN",2],
+["outstanding","adj","Not yet dealt with or completed.","There is still an outstanding request for FL380.","GEN",3],
+["due","adj","Expected to arrive or happen at a particular time.","The inbound flight is due at the boundary fix at 1425.","GEN",2],
+["further","adj","Additional; more of the same.","Expect further climb in ten miles.","GEN",1],
+["clearance limit","n","The point to which an aircraft is cleared and beyond which it may not fly without a new clearance.","The clearance limit is the holding fix at the boundary.","NAV",2],
+["block","n","A range of levels or a section of airspace reserved together.","The exercise reserved a block of levels between FL200 and FL280.","NAV",2],
+["abeam","adv","To the side of the aircraft, at a right angle to its track.","Report abeam the field on the northbound airway.","NAV",2],
+["reciprocal","adj","Opposite in direction, such as tracks or headings 180 degrees apart.","The two aircraft are on reciprocal tracks at the same level.","NAV",2],
+["converge","v","To move closer together towards the same point.","The two tracks converge over the boundary fix.","NAV",2],
+["diverge","v","To move apart in different directions.","Turn the traffic ten degrees so that the tracks diverge.","NAV",2],
+["merge","v","To join together into one flow or stream.","The two arrival flows merge at the entry fix.","NAV",2],
+["staggered","adj","Arranged at alternating positions or times so that things do not coincide.","Opposite flows use staggered levels along the corridor.","NAV",3],
+["closing","adj","Getting nearer; reducing the distance between two aircraft.","The conflicting traffic is closing fast from the west.","NAV",2],
+["head-on","adv","Directly facing each other; front towards front.","The tracks were head-on until the avoiding turn.","NAV",2],
+["sequence","n","The order in which aircraft are arranged, especially for approach.","You are number three in the approach sequence.","NAV",1],
+["interval","n","The time or distance between two events or aircraft.","Apply a two-minute interval between departures.","NAV",1],
+["established","adj","Flying accurately on the required track, localizer or procedure.","Report established on the localizer runway 12.","NAV",1],
+["overhead","adv","Directly above a point or place.","The formation will route overhead the field at FL80.","NAV",1],
+["give way","phrase","To let another aircraft or vehicle pass first.","The helicopter will give way to the aircraft on final.","MOV",1],
+["top of descent","n","The point where an aircraft leaves its cruising level and starts down.","The crew prefers to stay at cruise until the top of descent.","MOV",2],
+["step climb","n","A series of climbs to higher levels as the aircraft becomes lighter on fuel.","The heavy jet requested a step climb towards FL380.","MOV",2],
+["profile","n","The planned vertical path of a flight.","The early descent put the aircraft below its normal profile.","MOV",2],
+/* BATCH 4 — COORDINATION, FREQUENCY & UNIT LIFE */
+["handoff","n","The transfer of radar identification and communications of an aircraft from one controller to the next.","The handoff to the next sector was completed before the boundary.","NAV",2],
+["point out","n","A US coordination action in which radar identification is transferred to another controller without transferring communications.","The adjacent sector approved a point out for the crossing traffic.","NAV",3],
+["visual","adj","Done by looking outside rather than by using instruments.","The crew requested a visual approach to runway 30.","MOV",1],
+["RVR","n","Runway Visual Range — the distance a pilot can see along the runway, measured by instruments.","The RVR dropped below the approach minimum.","WX",2],
+["hazardous materials","n","Substances that are dangerous to transport, such as chemicals or explosives (also called dangerous goods).","The freighter is carrying hazardous materials on the main deck.","EMRG",2],
+["downwind","n","The leg of the traffic circuit flown parallel to the runway, opposite to the landing direction.","Extend the downwind leg, traffic is on a five-mile final.","MOV",1],
+["extend","v","To make longer, or to move a surface or the landing gear out into position.","The crew will extend the landing gear early because of the hydraulic problem.","GEN",1],
+["manual","adj","Operated by hand or by a person rather than automatically; also, a book of instructions.","After the autopilot failure the crew continued under manual control.","GEN",1],
+["headquarters","n","The main office of an organization, where it is managed from.","The incident report was forwarded to headquarters.","GEN",1],
+["landing gear","n","The wheels and their supporting structure that an aircraft uses on the ground.","The landing gear failed to lock down and the crew is troubleshooting.","ACFT",1],
+["fuel dump","n","The deliberate release of fuel in flight to reduce landing weight (also called fuel jettison).","The fuel dump will take place over the sea at FL120.","ACFT",2],
+["circuit","n","The standard rectangular pattern flown around an aerodrome for takeoff and landing training.","The trainee will fly one more circuit before landing.","MOV",2],
+["release","n","Permission given to another unit or to an aircraft to act, such as a departure release or a release for climb.","The military sector approved a release for further climb.","NAV",2],
+["flow control","n","Measures that limit the number of flights in a period to prevent overload.","Departures to Europe are delayed by flow control this morning.","NAV",2],
+["slot","n","A time window in which a flight must depart, issued by flow management.","The flight will miss its slot unless it departs within ten minutes.","NAV",1],
+["blind","adv","Transmitting without knowing whether anyone receives you.","After the radio failure the crew transmitted blind on the emergency frequency.","COM",2],
+["bingo","n","A military term for the fuel level at which an aircraft must leave its task and return to base.","The fighters will leave the area when they reach bingo fuel.","ACFT",3],
+["turnaround","n","The time an aircraft spends on the ground between arrival and the next departure.","A quick turnaround of forty minutes is planned in Larnaca.","GEN",2],
+["roster","n","A list showing who works on which days and shifts.","The December roster will be published next week.","GEN",2],
+["debrief","n","A short meeting after an event or training session to review what happened.","The instructor held a short debrief after the simulator session.","GEN",1],
+["handover","n","The passing of a working position, with all relevant information, from one person to the next.","Give a full handover before leaving the position.","GEN",1],
+["proficiency","n","A high level of skill, especially one measured in a test.","Controllers must pass a language proficiency check every few years.","GEN",2],
+["refresher","n","Training that renews and updates knowledge or skills a person already has.","A refresher is scheduled in the simulator next month.","GEN",2],
+["currency","n","The state of having practised a skill recently enough to remain qualified.","The controller lost currency on the sector after a long absence.","GEN",3],
+/* BATCH 5 — HUMAN FACTORS, MEDICAL & GROUND OPS */
+["hypoxia","n","A dangerous lack of oxygen in the body, usually at high altitude.","The crew suspected hypoxia and started an emergency descent.","EMRG",3],
+["incapacitation","n","A state in which a person suddenly becomes unable to perform their duties.","The first officer declared an emergency after the captain's incapacitation.","EMRG",3],
+["vertigo","n","A false sensation of spinning or movement; loss of balance.","The pilot reported vertigo after flying into cloud.","EMRG",3],
+["disorientation","n","The state of not knowing your position or which way is up.","Spatial disorientation at night is a known cause of accidents.","EMRG",3],
+["hyperventilation","n","Breathing too fast, often because of stress, causing dizziness.","A panicking passenger showed signs of hyperventilation.","EMRG",3],
+["airsickness","n","Nausea caused by the motion of flight.","Several passengers suffered airsickness in the severe turbulence.","EMRG",1],
+["nausea","n","The feeling that you are about to vomit.","The passenger complained of nausea and chest pain.","EMRG",2],
+["allergic","adj","Having a bad physical reaction to a substance such as food or medicine.","A passenger is having a severe allergic reaction to peanuts.","EMRG",2],
+["diabetic","adj","Related to diabetes, the condition of not being able to control blood sugar.","A diabetic passenger on board requires medical assistance on arrival.","EMRG",2],
+["collapse","v","To fall down suddenly because of illness or weakness.","A cabin crew member saw the passenger collapse in the aisle.","EMRG",2],
+["labour","n","The process of giving birth.","A passenger has gone into labour and the crew request priority.","EMRG",2],
+["defibrillator","n","A device that gives an electric shock to restart the heart.","The cabin crew used the onboard defibrillator.","EMRG",2],
+["fatigue","n","Extreme tiredness that reduces performance; in engineering, weakening of metal caused by repeated stress.","Crew fatigue was a factor in the missed radio calls.","GEN",1],
+["startle","n","A sudden shock reaction that briefly impairs a person's performance.","The loud bang caused a startle response in the cockpit.","GEN",3],
+["complacency","n","A false feeling of safety that makes a person less careful.","Routine traffic can lead to complacency on quiet shifts.","GEN",3],
+["awareness","n","Knowing and understanding what is happening around you.","The distraction reduced the crew's awareness of the descent rate.","GEN",2],
+["refuel","v","To fill an aircraft with fuel.","The aircraft will refuel during the short turnaround.","GND",1],
+["chocks","n","Blocks placed against the wheels to stop the aircraft from moving.","The ground crew removed the chocks before pushback.","GND",2],
+["tug","n","A small, powerful vehicle used to push or pull aircraft.","The tug is connected and ready for pushback.","GND",2],
+["ramp","n","The US word for the apron, where aircraft park and are serviced.","The ramp is congested during the morning departure wave.","GND",2],
+["gate","n","A numbered position at the terminal where passengers board the aircraft.","The flight is holding short because its gate is still occupied.","GND",1],
+["inspection","n","A careful check of equipment or an area.","The runway will close for a routine inspection at midnight.","GND",1],
+["friction","n","The force that resists sliding between two surfaces.","A friction test will be carried out on the wet runway.","GND",3],
+["contamination","n","The presence of unwanted substances, such as snow or water on a runway.","Braking action is poor due to runway contamination.","GND",2],
+["standing water","n","A layer of water lying on the runway surface.","Standing water is reported on the last third of the runway.","GND",2],
+["wildlife","n","Wild animals, which can be a hazard near runways.","Wildlife activity was reported near the threshold.","GND",2],
+["work in progress","phrase","Construction or maintenance being carried out, for example on the movement area.","Taxiway B is closed due to work in progress.","GND",2],
+["displaced","adj","Moved from the normal position; a displaced threshold starts further down the runway.","Expect a displaced threshold due to the work at the runway end.","GND",3],
+/* BATCH 6 — CORE OPS, SURVEILLANCE & CNS */
+["aerodrome","n","Any defined area used for aircraft takeoff, landing and movement; the official ICAO word for an airfield.","The aerodrome is closed at night except for emergencies.","GND",1],
+["elevation","n","The height of a point on the ground, such as an aerodrome, above sea level.","The aerodrome elevation is 135 feet.","NAV",2],
+["traffic","n","Aircraft that are flying or moving, especially those relevant to your position.","There is crossing traffic two thousand feet above.","NAV",1],
+["TCAS","n","Traffic Collision Avoidance System — onboard equipment that warns pilots of nearby aircraft and can command a climb or descent.","The crew is following a TCAS resolution advisory.","ACFT",2],
+["identification","n","Confirming who or what something is, such as matching a radar target to an aircraft.","Radar identification was established after the ident.","NAV",2],
+["proximity","n","Closeness in distance to something.","The alert was triggered by the proximity of the two targets.","NAV",2],
+["airway","n","A designated route in the sky connecting waypoints and navigation aids.","The military zone is active five miles west of the airway.","NAV",1],
+["waypoint","n","A named geographical point used to define a route.","Proceed direct to the next waypoint.","NAV",1],
+["assign","v","To give something officially, such as a code, level or task.","Assign FL340 to the northbound flight.","GEN",1],
+["broadcast","n","A transmission sent to all stations, not to one specific receiver.","Aircraft in the area heard the broadcast on the emergency frequency.","COM",2],
+["compulsory","adj","Required by the rules; something that must be done.","Report over the compulsory reporting point at the FIR boundary.","GEN",2],
+["datalink","n","A system that exchanges digital messages between aircraft and the ground instead of voice.","The clearance was sent by datalink instead of voice.","COM",2],
+["discrete","adj","Separate and individually assigned, such as a transponder code for one aircraft.","Assign a discrete code to the VFR flight.","COM",2],
+["estimated","adj","Calculated approximately, not measured exactly.","The estimated time over the boundary is 1425.","GEN",1],
+["FIR","n","Flight Information Region — a large volume of airspace in which flight information and alerting services are provided.","The flight will enter the Nicosia FIR at time 40.","NAV",1],
+["visibility","n","The distance you can see, reported in metres or kilometres.","Visibility has improved to ten kilometres.","WX",1],
+["communication","n","The exchange of information between people or stations.","All communication with the aircraft was lost over the sea.","COM",1],
+["heading","n","The direction the aircraft's nose is pointing, in degrees.","The aircraft is maintaining a heading of 270 degrees.","NAV",1],
+["vector","n","An instruction giving a heading to fly, used to guide an aircraft by radar.","The controller issued a vector around the weather.","NAV",1],
+["ident","n","A transponder function that briefly highlights the aircraft on the radar display.","Ask the pilot to squawk ident.","COM",1],
+["precision","n","Being exact and accurate; a precision approach gives both lateral and vertical guidance.","Runway 12 is equipped for precision approaches.","NAV",2],
+["threshold","n","The beginning of the part of the runway available for landing.","The glider landed short of the threshold.","GND",1],
+["touchdown","n","The moment the aircraft's wheels touch the runway.","A smooth touchdown was reported despite the gusty crosswind.","MOV",1],
+["avoidance","n","The act of keeping away from something, such as weather or traffic.","The crew requested a turn for weather avoidance.","GEN",2],
+["unlawful interference","n","The formal term for any illegal act that threatens the safety of an aircraft, such as hijacking or sabotage.","The transponder code 7500 indicates unlawful interference.","EMRG",2],
+["ADS-B","n","Automatic Dependent Surveillance–Broadcast — technology in which aircraft automatically transmit their position for surveillance.","The light aircraft is visible only through ADS-B.","COM",2],
+["reduce","v","To make smaller in amount, size or speed.","Reduce speed to 250 knots for sequencing.","GEN",1],
+/* BATCH 7 — CLEARANCE & RT VERBS */
+["increase","v","To make larger in amount, size or speed.","Increase your rate of climb until passing FL200.","GEN",1],
+["maintain","v","To keep something at the same level or state.","Maintain the present heading until advised.","GEN",1],
+["resume","v","To start again after a pause or interruption.","Resume own navigation direct to the exit fix.","GEN",1],
+["proceed","v","To continue or go forward, especially towards a place.","After the delay the flight may proceed on its planned route.","GEN",1],
+["remain","v","To stay in the same place or condition.","Remain outside controlled airspace until further advised.","GEN",1],
+["report","v","To give information about something, especially when reaching a point or level.","Report reaching FL240.","COM",1],
+["advise","v","To inform or tell someone, especially in radio messages.","Advise when ready to copy the new route.","COM",1],
+["acknowledge","v","To confirm that you have received and understood a message.","Acknowledge the amended clearance with a full readback.","COM",1],
+["monitor","v","To listen to a frequency or watch something continuously, without transmitting.","Monitor the tower frequency, do not call.","COM",1],
+["verify","v","To check and confirm that something is correct.","Verify the cleared level with the pilot.","COM",2],
+["recycle","v","To switch equipment off and on again to reset it.","Ask the pilot to recycle the transponder.","COM",2],
+["terminate","v","To end something completely.","The radar service will terminate at the boundary.","GEN",2],
+["commence","v","To begin; a formal word for starting.","The runway works will commence after the last departure.","GEN",2],
+["until further notice","phrase","From now on, with no end time given yet.","The airspace is closed until further notice.","GEN",2],
+/* BATCH 8 — WEATHER INTENSITY, SYSTEMS & CNS THREATS */
+["microburst","n","A small, intense downdraft that spreads out near the ground, extremely dangerous on approach and departure.","The aircraft went around after a microburst alert on final.","WX",3],
+["moderate","adj","Medium in strength; between light and severe on reporting scales.","Moderate turbulence was reported between FL180 and FL240.","WX",1],
+["severe","adj","Very strong or dangerous in intensity.","Severe turbulence injured two cabin crew members.","WX",1],
+["turbulence","n","Irregular, rough movement of air that shakes the aircraft.","The crew requested a level change due to continuous turbulence.","WX",1],
+["flight controls","n","The surfaces and systems used to steer the aircraft, such as ailerons, elevator and rudder.","The crew reported a problem with the flight controls.","ACFT",1],
+["galley","n","The kitchen area of an aircraft.","Smoke was reported coming from the aft galley.","ACFT",1],
+["leading edge flaps","n","Hinged surfaces on the front edge of the wing that give more lift at low speed, similar in purpose to slats.","The leading edge flaps failed to retract after departure.","ACFT",2],
+["stabilizer","n","The fixed horizontal or vertical surface of the tail that keeps the aircraft steady.","A stabilizer trim problem forced the crew to return.","ACFT",2],
+["controllability","n","How well an aircraft responds to and can be controlled by the pilot.","After the trim failure the crew carried out a controllability check.","ACFT",3],
+["redundancy","n","Having backup systems so that a single failure does not stop the operation.","The aircraft lost one hydraulic system but redundancy kept the controls working.","GEN",3],
+["lateral","adj","Relating to sideways direction or movement.","Apply lateral separation until the climb is approved.","NAV",1],
+["vertical","adj","Relating to up-and-down direction or movement.","Maintain vertical separation of 2,000 feet above FL410.","NAV",1],
+["braking action","n","How well the wheels can grip and slow the aircraft on the runway, reported as good, medium or poor.","The tower requested a braking action report from the landing traffic.","GND",1],
+["directional control","n","The ability to keep the aircraft pointing and moving in the intended direction, especially on the runway.","The crew lost directional control after the tyre burst on landing.","GND",2],
+["extended","adj","Made longer than normal, such as an extended downwind or final.","Expect an extended downwind due to the departure sequence.","MOV",2],
+["operator","n","The company or organization that operates the aircraft, such as an airline.","The operator requested priority handling for the delayed flight.","GEN",1],
+["jamming","n","Deliberate transmission of interference to block radio or navigation signals.","GPS jamming was reported along the northern airway.","COM",2],
+["spoofing","n","Sending false signals that pretend to be real ones, causing wrong position or identity information.","GPS spoofing caused several aircraft to show false positions.","COM",2],
+["debris","n","Scattered pieces of broken material or rubbish.","Debris from the burst tyre was found on the runway.","GND",1],
+["dangerous goods","n","The ICAO term for articles or substances that can pose a risk when transported by air.","The cargo manifest lists dangerous goods in the forward hold.","EMRG",2],
+["UN number","n","A four-digit code that identifies a hazardous substance in transport, assigned by the United Nations.","The fire services asked for the UN number of the spilled chemical.","EMRG",3]
+];
+const SEED = RAW.map((r,i)=>({id:'s'+String(i+1).padStart(3,'0'),term:r[0],pos:r[1],def:r[2],ex:r[3],cat:r[4],lvl:r[5]}));
+
+/* ---------- state ---------- */
+let BANK=[], SOURCE='loading', UPDATED=null;
+let filterCat='ALL', filterLvl=0;
+let EDIT=null, DIRTY=false, editingId=null;
+const MISS = JSON.parse(localStorage.getItem('accng_miss')||'{}');
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rxesc = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const sample = (a,n)=>shuffle(a).slice(0,n);
+const newId = ()=> 'w'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const saveMiss = ()=> localStorage.setItem('accng_miss', JSON.stringify(MISS));
+const catColor = c => (CATS[c]||CATS.GEN).color;
+const catName = c => (CATS[c]||CATS.GEN).name;
+const exValid = w => !w.ex || new RegExp('\\b'+rxesc(w.term)+'\\b','i').test(w.ex);
+
+/* ---------- distractor safety: hard questions, but never two valid answers ---------- */
+/* SYN_GROUPS: near-synonyms (definitions overlap) — never together as options in ANY game */
+const SYN_GROUPS=[
+["landing gear","undercarriage"],
+["fuel dump","jettison"],
+["apron","ramp"],
+["gate","stand"],
+["amended","revised"],
+["garbled","unreadable","distorted"],
+["unruly","disruptive"],
+["vicinity","proximity"],
+["airway","corridor"],
+["extend","extended"],
+["slats","leading edge flaps"],
+["fod","debris"],
+["hazardous materials","dangerous goods"]
+];
+/* CTX_GROUPS: context-interchangeable (fit the same sentences) — never together in Fill the Gap */
+const CTX_GROUPS=[
+["aileron","rudder","elevator","flaps","slats","spoilers","flight controls","stabilizer","empennage","landing gear","undercarriage","leading edge flaps"],
+["gust","squall","windshear","downdraft","updraft","crosswind","tailwind","microburst","turbulence"],
+["drizzle","sleet","hail","slush","standing water","contamination"],
+["cardiac arrest","stroke","seizure","nausea","airsickness","hyperventilation","vertigo","hypoxia","fracture","incapacitation","disorientation"],
+["stall","spin","spiral","upset","roll","yaw","pitch","buffet","attitude"],
+["bank","veer","swerve","drift","glide","soar","hover","plummet","oscillate"],
+["surge","flameout","vibration","overheat","relight","shut down","windmilling"],
+["decompression","pressurization"],
+["divert","reroute","detour"],
+["converge","diverge","merge"],
+["overshoot","undershoot"],
+["handoff","handover"],
+["de-ice","refuel"],
+["suspend","hamper","terminate","commence"],
+["rotation","liftoff","climb-out"],
+["thrust","reverse thrust"],
+["eject","evacuate"],
+["blocked","broken","faint"],
+["heading","vector"],
+["ident","identification"],
+["rvr","visibility"],
+["flare","touchdown"],
+["due","estimated"],
+["reduce","increase","decelerate"],
+["advise","notify","report"],
+["acknowledge","verify"],
+["datalink","broadcast","communication"],
+["moderate","severe"],
+["lateral","vertical"],
+["directional control","controllability"],
+["jamming","spoofing","interference"]
+];
+function inSameGroup(a,b,groups){
+  const x=a.term.toLowerCase(), y=b.term.toLowerCase();
+  return groups.some(g=>g.includes(x)&&g.includes(y));
+}
+/* Picks 3 distractors for w. Tiers keep questions hard (same category + same part of speech first)
+   while group rules keep them single-answer. extraOk lets callers add checks (e.g. gap mode). */
+function pickDistractors(w,pool,groups,needPos,extraOk){
+  const res=[];
+  const ok=x=>x.id!==w.id && !res.includes(x) && !inSameGroup(w,x,groups) && (!extraOk||extraOk(x));
+  const tiers = needPos ? [
+    x=>ok(x)&&x.pos===w.pos&&x.cat===w.cat,
+    x=>ok(x)&&x.pos===w.pos,
+    x=>ok(x)&&x.cat===w.cat,
+    ok
+  ] : [
+    x=>ok(x)&&x.cat===w.cat&&x.pos===w.pos,
+    x=>ok(x)&&x.cat===w.cat,
+    x=>ok(x)&&x.pos===w.pos,
+    ok
+  ];
+  for(const t of tiers){
+    for(const c of shuffle(pool.filter(t))){ if(res.length<3) res.push(c); }
+    if(res.length>=3) break;
+  }
+  return res;
+}
+/* Match-Up: pick n words with no synonym conflicts between any pair */
+function pickMatchSet(pool,n){
+  const res=[];
+  for(const w of shuffle(pool)){
+    if(res.length>=n) break;
+    if(!res.some(x=>inSameGroup(w,x,SYN_GROUPS))) res.push(w);
+  }
+  for(const w of shuffle(pool)){ // safety fill for tiny filtered pools
+    if(res.length>=n) break;
+    if(!res.includes(w)) res.push(w);
+  }
+  return res;
+}
+
+/* ---------- data loading ---------- */
+async function loadBank(){
+  try{
+    const r = await fetch('words.json',{cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    const d = await r.json();
+    if(Array.isArray(d.words) && d.words.length){ BANK=d.words; SOURCE='file'; UPDATED=d.updatedAt||null; }
+    else { BANK=SEED.slice(); SOURCE='builtin'; }
+  }catch(e){ BANK=SEED.slice(); SOURCE='builtin'; }
+  refreshBankStat(); renderFilters(); refreshCount();
+}
+function refreshBankStat(){
+  const el=$('bankstat');
+  if(SOURCE==='file'){
+    el.className='bankstat';
+    const dt = UPDATED ? new Date(UPDATED).toLocaleDateString('en-GB') : '';
+    el.innerHTML='<b>&#9679; LIVE</b> '+BANK.length+' words'+(dt?'<br>updated '+dt:'');
+  }else{
+    el.className='bankstat offline';
+    el.innerHTML='<b>&#9679; BUILT-IN BANK</b> '+BANK.length+' words';
+  }
+}
+
+/* ---------- filters ---------- */
+function filtered(){
+  return BANK.filter(w=>(filterCat==='ALL'||w.cat===filterCat)&&(filterLvl===0||w.lvl===filterLvl));
+}
+function renderFilters(){
+  const chips=$('catchips'); chips.innerHTML='';
+  const all=document.createElement('button');
+  all.className='chip'+(filterCat==='ALL'?' on':''); all.innerHTML='All categories';
+  all.onclick=()=>{filterCat='ALL';renderFilters();refreshCount();};
+  chips.appendChild(all);
+  Object.keys(CATS).forEach(c=>{
+    const b=document.createElement('button');
+    b.className='chip'+(filterCat===c?' on':'');
+    b.innerHTML='<span class="dot" style="background:'+CATS[c].color+'"></span>'+CATS[c].name;
+    b.onclick=()=>{filterCat=c;renderFilters();refreshCount();};
+    chips.appendChild(b);
+  });
+  const lr=$('lvlrow'); lr.innerHTML='';
+  [['All levels',0],['1 Core',1],['2 Extended',2],['3 Advanced',3]].forEach(([t,v])=>{
+    const b=document.createElement('button');
+    b.className='lvl'+(filterLvl===v?' on':''); b.textContent=t;
+    b.onclick=()=>{filterLvl=v;renderFilters();refreshCount();};
+    lr.appendChild(b);
+  });
+}
+function refreshCount(){
+  $('fcount').innerHTML='<b>'+filtered().length+'</b> words in this selection';
+}
+
+/* ---------- navigation ---------- */
+function show(v){
+  document.querySelectorAll('.view').forEach(s=>s.classList.remove('active'));
+  $('v-'+v).classList.add('active');
+  if(matchTimer && v!=='match'){ clearInterval(matchTimer); matchTimer=null; }
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('[data-go]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const v=b.dataset.go;
+    if(v==='home'){show('home');return;}
+    if(v==='flash') startFlashSetup();
+    else if(v==='quiz') startQuiz();
+    else if(v==='gap') startGap();
+    else if(v==='match') startMatch();
+    else if(v==='dict') openDict();
+    show(v);
+  });
+});
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('.modal').classList.remove('open')));
+
+function stripHTML(w,opts={}){
+  return '<div class="strip" style="--sc:'+catColor(w.cat)+'">'
+    +'<div class="s-meta">'+esc(catName(w.cat))+' &middot; L'+w.lvl+'</div>'
+    +'<div><span class="s-term">'+esc(w.term)+'</span><span class="s-pos">('+esc(w.pos)+')</span></div>'
+    +'<div class="s-def">'+esc(w.def)+'</div>'
+    +(w.ex&&!opts.noEx?'<div class="s-ex">&ldquo;'+esc(w.ex)+'&rdquo;</div>':'')
+    +'</div>';
+}
+
+/* =====================================================
+   FLASHCARDS
+===================================================== */
+let fDeck=[],fIdx=0,fGot=0,fAgain=0,fTotal=0;
+function trickyWords(){ return filtered().filter(w=>(MISS[w.id]||0)>=2); }
+function startFlashSetup(){
+  $('f-setup').style.display=''; $('f-play').style.display='none'; $('f-done').style.display='none';
+  $('f-trickyn').textContent=trickyWords().length; $('f-prog').textContent='';
+}
+$('f-start-all').onclick=()=>startFlash(false);
+$('f-start-tricky').onclick=()=>startFlash(true);
+function startFlash(tricky){
+  const pool = tricky?trickyWords():filtered();
+  if(pool.length<1){ alert('No words in this selection.'); return; }
+  fDeck=shuffle(pool); fIdx=0; fGot=0; fAgain=0; fTotal=fDeck.length;
+  $('f-setup').style.display='none'; $('f-play').style.display=''; $('f-done').style.display='none';
+  showFCard();
+}
+function showFCard(){
+  if(fIdx>=fDeck.length){ return endFlash(); }
+  const w=fDeck[fIdx];
+  $('fcard').classList.remove('flipped');
+  $('f-front').innerHTML='<div class="s-meta">'+esc(catName(w.cat))+' &middot; L'+w.lvl+'</div>'
+    +'<div class="fc-big">'+esc(w.term)+'</div><div class="fc-pos">('+esc(w.pos)+')</div>'
+    +'<div class="fc-hint">tap to flip</div>';
+  $('f-back').innerHTML='<div class="s-meta">'+esc(catName(w.cat))+' &middot; L'+w.lvl+'</div>'
+    +'<div class="s-def" style="font-size:16.5px">'+esc(w.def)+'</div>'
+    +(w.ex?'<div class="s-ex">&ldquo;'+esc(w.ex)+'&rdquo;</div>':'');
+  $('f-front').style.setProperty('--sc',catColor(w.cat));
+  $('f-back').style.setProperty('--sc',catColor(w.cat));
+  $('f-prog').textContent=(Math.min(fIdx+1,fTotal))+' / '+fTotal+(fDeck.length>fTotal?' (+'+(fDeck.length-fTotal)+' repeats)':'');
+}
+$('fcard').onclick=()=>$('fcard').classList.toggle('flipped');
+$('f-again').onclick=()=>{
+  const w=fDeck[fIdx]; MISS[w.id]=(MISS[w.id]||0)+1; saveMiss(); fAgain++;
+  fDeck.splice(Math.min(fIdx+4,fDeck.length),0,w); // requeue a few cards ahead
+  fIdx++; showFCard();
+};
+$('f-got').onclick=()=>{
+  const w=fDeck[fIdx]; if(MISS[w.id]) { MISS[w.id]=Math.max(0,MISS[w.id]-1); saveMiss(); }
+  fGot++; fIdx++; showFCard();
+};
+function endFlash(){
+  $('f-play').style.display='none'; $('f-done').style.display='';
+  $('f-done').innerHTML='<div class="result"><div class="big">'+fGot+' &#10003;</div>'
+    +'<div class="rsub">'+fAgain+' marked &ldquo;Again&rdquo; &middot; tricky words are saved for review</div>'
+    +'<div class="rbtns"><button class="b-next" onclick="startFlashSetup()">New deck</button>'
+    +'<button class="b-ghost" onclick="show(\'home\')">Menu</button></div></div>';
+}
+
+/* =====================================================
+   QUIZ (10 questions, both directions)
+===================================================== */
+let qQs=[],qIdx=0,qScore=0,qWrong=[];
+function startQuiz(){
+  const pool=filtered();
+  if(pool.length<4){ $('q-area').innerHTML='<div class="notice">You need at least 4 words in the selection for a quiz. Widen the filters.</div>'; $('q-prog').textContent=''; return; }
+  qQs = sample(pool, Math.min(10,pool.length)).map(w=>{
+    const dir = Math.random()<0.5?'t2d':'d2t';
+    const dis = pickDistractors(w,pool,SYN_GROUPS,false,null);
+    return {w,dir,opts:shuffle([w,...dis])};
+  });
+  qIdx=0;qScore=0;qWrong=[];
+  renderQ();
+}
+function renderQ(){
+  if(qIdx>=qQs.length) return endQuiz();
+  const q=qQs[qIdx], w=q.w;
+  $('q-prog').textContent=(qIdx+1)+' / '+qQs.length;
+  let html='<div class="qbox">';
+  if(q.dir==='t2d'){
+    html+='<div class="qask">What does this word mean?</div><div class="qterm">'+esc(w.term)+' <span class="s-pos" style="font-size:14px;color:var(--dim)">('+esc(w.pos)+')</span></div>';
+  }else{
+    html+='<div class="qask">Which word matches this definition?</div><div class="qmain">'+esc(w.def)+'</div>';
+  }
+  html+='</div><div class="opts">';
+  q.opts.forEach((o,i)=>{
+    const label = q.dir==='t2d'?o.def:o.term;
+    html+='<button class="opt" data-i="'+i+'">'+esc(label)+'</button>';
+  });
+  html+='</div><div class="feedback" id="q-fb"></div><div class="nextbar" style="display:none" id="q-nextbar"><button class="b-next" id="q-next">Next</button></div>';
+  $('q-area').innerHTML=html;
+  document.querySelectorAll('#q-area .opt').forEach(b=>{
+    b.onclick=()=>{
+      const pick=q.opts[+b.dataset.i];
+      document.querySelectorAll('#q-area .opt').forEach(x=>x.disabled=true);
+      const correctIdx=q.opts.indexOf(w);
+      document.querySelectorAll('#q-area .opt')[correctIdx].classList.add('correct');
+      if(pick===w){ qScore++; }
+      else{ b.classList.add('wrong'); qWrong.push(w); MISS[w.id]=(MISS[w.id]||0)+1; saveMiss(); }
+      const fb=$('q-fb'); fb.style.display='block';
+      fb.innerHTML='<b>'+esc(w.term)+'</b> — '+esc(w.def)+(w.ex?'<br><span style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px">&ldquo;'+esc(w.ex)+'&rdquo;</span>':'');
+      $('q-nextbar').style.display='flex';
+      $('q-next').onclick=()=>{qIdx++;renderQ();};
+    };
+  });
+}
+function endQuiz(){
+  $('q-prog').textContent='';
+  let html='<div class="result"><div class="big">'+qScore+' / '+qQs.length+'</div>'
+    +'<div class="rsub">'+(qScore===qQs.length?'Perfect score — readability five.':qScore>=qQs.length*0.7?'Good work — keep drilling the misses.':'Worth another round — the misses were added to your tricky words.')+'</div>';
+  if(qWrong.length){
+    html+='<div class="wronglist">'+qWrong.map(w=>stripHTML(w,{noEx:true})).join('')+'</div>';
+  }
+  html+='<div class="rbtns"><button class="b-next" onclick="startQuiz()">Play again</button><button class="b-ghost" onclick="show(\'home\')">Menu</button></div></div>';
+  $('q-area').innerHTML=html;
+}
+
+/* =====================================================
+   FILL THE GAP
+===================================================== */
+let gQs=[],gIdx=0,gScore=0;
+function gapRegex(t){ return new RegExp('\\b'+rxesc(t)+'\\b','i'); }
+function startGap(){
+  const pool=filtered().filter(w=>w.ex && gapRegex(w.term).test(w.ex));
+  if(pool.length<4){ $('g-area').innerHTML='<div class="notice">Not enough words with example sentences in this selection. Widen the filters.</div>'; $('g-prog').textContent=''; return; }
+  const gapGroups = SYN_GROUPS.concat(CTX_GROUPS);
+  gQs = sample(pool, Math.min(10,pool.length)).map(w=>{
+    // distractor must not itself appear in the sentence (would fit the gap or give a hint)
+    const notInSentence = x => !new RegExp('\\b'+rxesc(x.term)+'\\b','i').test(w.ex);
+    const dis = pickDistractors(w,pool,gapGroups,true,notInSentence);
+    return {w,opts:shuffle([w,...dis])};
+  });
+  gIdx=0;gScore=0; renderGap();
+}
+function renderGap(){
+  if(gIdx>=gQs.length) return endGap();
+  const q=gQs[gIdx], w=q.w;
+  $('g-prog').textContent=(gIdx+1)+' / '+gQs.length;
+  const sentence = esc(w.ex).replace(gapRegex(w.term),'<span class="gapblank">?</span>');
+  let html='<div class="qbox"><div class="qask">Choose the missing word</div><div class="qmain">&ldquo;'+sentence+'&rdquo;</div></div><div class="opts">';
+  q.opts.forEach((o,i)=>{ html+='<button class="opt" data-i="'+i+'" style="font-family:\'IBM Plex Mono\',monospace;font-weight:600">'+esc(o.term)+'</button>'; });
+  html+='</div><div class="feedback" id="g-fb"></div><div class="nextbar" style="display:none" id="g-nextbar"><button class="b-next" id="g-next">Next</button></div>';
+  $('g-area').innerHTML=html;
+  document.querySelectorAll('#g-area .opt').forEach(b=>{
+    b.onclick=()=>{
+      const pick=q.opts[+b.dataset.i];
+      document.querySelectorAll('#g-area .opt').forEach(x=>x.disabled=true);
+      document.querySelectorAll('#g-area .opt')[q.opts.indexOf(w)].classList.add('correct');
+      if(pick===w) gScore++;
+      else { b.classList.add('wrong'); MISS[w.id]=(MISS[w.id]||0)+1; saveMiss(); }
+      const fb=$('g-fb'); fb.style.display='block';
+      fb.innerHTML='<b>'+esc(w.term)+'</b> ('+esc(w.pos)+') — '+esc(w.def);
+      $('g-nextbar').style.display='flex';
+      $('g-next').onclick=()=>{gIdx++;renderGap();};
+    };
+  });
+}
+function endGap(){
+  $('g-prog').textContent='';
+  $('g-area').innerHTML='<div class="result"><div class="big">'+gScore+' / '+gQs.length+'</div>'
+    +'<div class="rsub">Context is where vocabulary sticks.</div>'
+    +'<div class="rbtns"><button class="b-next" onclick="startGap()">Play again</button><button class="b-ghost" onclick="show(\'home\')">Menu</button></div></div>';
+}
+
+/* =====================================================
+   MATCH-UP (6 pairs against the clock)
+===================================================== */
+let matchTimer=null, mStart=0, mLeft=0, mSelTerm=null;
+function fmtT(s){ return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+function startMatch(){
+  const pool=filtered();
+  if(pool.length<6){ $('m-area').innerHTML='<div class="notice">You need at least 6 words in the selection. Widen the filters.</div>'; return; }
+  const six=pickMatchSet(pool,6); mLeft=6; mSelTerm=null;
+  const terms=shuffle(six), defs=shuffle(six);
+  let html='<div class="mgrid"><div class="mcol">';
+  terms.forEach(w=>{ html+='<button class="mbtn term" data-id="'+w.id+'">'+esc(w.term)+'</button>'; });
+  html+='</div><div class="mcol">';
+  defs.forEach(w=>{ html+='<button class="mbtn def" data-id="'+w.id+'">'+esc(w.def)+'</button>'; });
+  html+='</div></div>';
+  $('m-area').innerHTML=html;
+  if(matchTimer) clearInterval(matchTimer);
+  mStart=Date.now();
+  $('m-timer').textContent='00:00';
+  matchTimer=setInterval(()=>{ $('m-timer').textContent=fmtT(Math.floor((Date.now()-mStart)/1000)); },500);
+  document.querySelectorAll('#m-area .mbtn.term').forEach(b=>{
+    b.onclick=()=>{ document.querySelectorAll('#m-area .mbtn.term').forEach(x=>x.classList.remove('sel')); b.classList.add('sel'); mSelTerm=b; };
+  });
+  document.querySelectorAll('#m-area .mbtn.def').forEach(b=>{
+    b.onclick=()=>{
+      if(!mSelTerm) return;
+      if(mSelTerm.dataset.id===b.dataset.id){
+        mSelTerm.classList.remove('sel'); mSelTerm.classList.add('done'); b.classList.add('done');
+        mSelTerm=null; mLeft--;
+        if(mLeft===0) endMatch();
+      }else{
+        b.classList.add('bad'); const t=mSelTerm;
+        setTimeout(()=>{ b.classList.remove('bad'); },450);
+        MISS[t.dataset.id]=(MISS[t.dataset.id]||0)+1; saveMiss();
+      }
+    };
+  });
+}
+function endMatch(){
+  clearInterval(matchTimer); matchTimer=null;
+  const secs=Math.floor((Date.now()-mStart)/1000);
+  const best=+localStorage.getItem('accng_bestmatch')||0;
+  let bestTxt='';
+  if(!best||secs<best){ localStorage.setItem('accng_bestmatch',secs); bestTxt='New personal best on this device!'; }
+  else bestTxt='Personal best: '+fmtT(best);
+  $('m-area').innerHTML='<div class="result"><div class="big">'+fmtT(secs)+'</div><div class="rsub">'+bestTxt+'</div>'
+    +'<div class="rbtns"><button class="b-next" onclick="startMatch()">Play again</button><button class="b-ghost" onclick="show(\'home\')">Menu</button></div></div>';
+}
+
+/* =====================================================
+   DICTIONARY
+===================================================== */
+function openDict(){ $('d-search').value=''; renderDict(); }
+function renderDict(){
+  const q=$('d-search').value.trim().toLowerCase();
+  const list=filtered()
+    .filter(w=>!q || w.term.toLowerCase().includes(q) || w.def.toLowerCase().includes(q))
+    .sort((a,b)=>a.term.localeCompare(b.term));
+  $('d-count').textContent=list.length+' words';
+  $('d-list').innerHTML=list.map(w=>stripHTML(w)).join('') || '<div class="notice">No matches.</div>';
+}
+$('d-search').addEventListener('input',renderDict);
+
+/* =====================================================
+   ADMIN
+===================================================== */
+$('gearbtn').onclick=()=>openAdmin();
+
+function openAdmin(){
+  if(!EDIT){ EDIT=JSON.parse(JSON.stringify(BANK)); DIRTY=false; }
+  $('a-search').value='';
+  renderAdmin(); show('admin');
+}
+function renderAdmin(){
+  const q=$('a-search').value.trim().toLowerCase();
+  $('a-count').textContent=EDIT.length+' words';
+  $('a-status').innerHTML=(DIRTY?'<b>&#9679; Unsaved changes</b> — press &ldquo;Download words.json&rdquo;, then replace the file in the GitHub repository to make them live for everyone.':'No pending changes. The live bank is the words.json file in the repository.');
+  const rows=EDIT
+    .map((w,i)=>({w,i}))
+    .filter(({w})=>!q || w.term.toLowerCase().includes(q) || w.def.toLowerCase().includes(q));
+  $('a-tbody').innerHTML=rows.map(({w,i})=>'<tr>'
+    +'<td class="t-term" style="border-left:3px solid '+catColor(w.cat)+';padding-left:10px">'+esc(w.term)
+    +(exValid(w)?'':' <span class="warnmark" title="Example sentence does not contain the term — this word will be skipped in Fill the Gap">&#9888;</span>')+'</td>'
+    +'<td class="hidem">'+esc(w.def)+'</td>'
+    +'<td class="t-cat">'+esc(w.cat)+'</td><td>'+w.lvl+'</td>'
+    +'<td style="white-space:nowrap"><button class="rowbtn" data-edit="'+i+'" title="Edit">&#9998;</button>'
+    +'<button class="rowbtn" data-del="'+i+'" title="Delete">&#10005;</button></td></tr>').join('');
+  document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>openWordModal(+b.dataset.edit));
+  document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{
+    const w=EDIT[+b.dataset.del];
+    if(confirm('Delete "'+w.term+'"?')){ EDIT.splice(+b.dataset.del,1); DIRTY=true; renderAdmin(); }
+  });
+}
+$('a-search').addEventListener('input',renderAdmin);
+
+/* word modal */
+const catSel=$('w-cat');
+Object.keys(CATS).forEach(c=>{ const o=document.createElement('option'); o.value=c; o.textContent=c+' — '+CATS[c].name; catSel.appendChild(o); });
+function openWordModal(idx){
+  editingId = (idx===undefined||idx===null||idx<0) ? null : idx;
+  $('w-title').textContent = editingId===null?'Add word':'Edit word';
+  const w = editingId===null ? {term:'',pos:'n',def:'',ex:'',cat:'GEN',lvl:1} : EDIT[editingId];
+  $('w-term').value=w.term; $('w-pos').value=w.pos||'n'; $('w-def').value=w.def; $('w-ex').value=w.ex||'';
+  $('w-cat').value=CATS[w.cat]?w.cat:'GEN'; $('w-lvl').value=w.lvl||1; $('w-err').textContent='';
+  $('mod-word').classList.add('open');
+}
+$('a-add').onclick=()=>openWordModal(null);
+$('w-save').onclick=()=>{
+  const w={ id: editingId===null?newId():EDIT[editingId].id,
+    term:$('w-term').value.trim(), pos:$('w-pos').value, def:$('w-def').value.trim(),
+    ex:$('w-ex').value.trim(), cat:$('w-cat').value, lvl:+$('w-lvl').value };
+  if(!w.term||!w.def){ $('w-err').textContent='Term and definition are required.'; return; }
+  if(w.ex && !exValid(w)){ $('w-err').textContent='The example does not contain the exact term "'+w.term+'". Fix the example (or clear it) so Fill the Gap can use it.'; return; }
+  if(editingId===null) EDIT.push(w); else EDIT[editingId]=w;
+  DIRTY=true; $('mod-word').classList.remove('open'); renderAdmin();
+};
+
+/* import */
+$('a-import').onclick=()=>{ $('imp-text').value=''; $('imp-err').textContent=''; $('imp-ok').textContent=''; $('mod-import').classList.add('open'); };
+function resolveCat(s){
+  s=(s||'').trim().toLowerCase(); if(!s) return 'GEN';
+  for(const c of Object.keys(CATS)){ if(c.toLowerCase()===s || CATS[c].name.toLowerCase()===s || CATS[c].name.toLowerCase().startsWith(s)) return c; }
+  return 'GEN';
+}
+$('imp-go').onclick=()=>{
+  const lines=$('imp-text').value.split(/\r?\n/).map(l=>l.replace(/\s+$/,'')).filter(l=>l.trim());
+  const errs=[]; let added=0;
+  lines.forEach((ln,i)=>{
+    const parts=(ln.includes('\t')?ln.split('\t'):ln.split(',')).map(p=>p.trim());
+    if(i===0 && /^term$/i.test(parts[0])) return; // header row
+    if(parts.length<3 || !parts[0] || !parts[2]){ errs.push('Line '+(i+1)+': needs at least term, pos, definition.'); return; }
+    const [term,pos,def,ex='',cat='',lvl='1']=parts;
+    EDIT.push({id:newId(),term,pos:pos||'n',def,ex,cat:resolveCat(cat),lvl:Math.min(3,Math.max(1,parseInt(lvl)||1))});
+    added++;
+  });
+  if(added){ DIRTY=true; renderAdmin(); }
+  $('imp-err').textContent=errs.join('\n');
+  $('imp-ok').textContent=added?added+' words imported into the editor. Review the table, then Publish.':'';
+};
+
+/* export */
+function download(name,text,type){
+  const b=new Blob([text],{type}); const a=document.createElement('a');
+  a.href=URL.createObjectURL(b); a.download=name; a.click(); URL.revokeObjectURL(a.href);
+}
+$('a-export-tsv').onclick=()=>{
+  const rows=[['term','pos','definition','example','category','level'].join('\t')]
+    .concat(EDIT.map(w=>[w.term,w.pos,w.def,w.ex,w.cat,w.lvl].join('\t')));
+  download('accnglish-words.tsv',rows.join('\n'),'text/tab-separated-values');
+};
+$('a-export-json').onclick=()=>download('accnglish-words.json',JSON.stringify(EDIT,null,2),'application/json');
+
+/* starter bank */
+$('a-seed').onclick=()=>{
+  if(confirm('Replace the editor contents with the built-in starter bank ('+SEED.length+' words)? Nothing goes live until you Publish.')){
+    EDIT=JSON.parse(JSON.stringify(SEED)); DIRTY=true; renderAdmin();
+  }
+};
+
+/* make live: download words.json for the repository */
+$('a-publish').onclick=()=>{
+  if(!EDIT.length){ alert('The editor is empty.'); return; }
+  const payload=JSON.stringify({words:EDIT, updatedAt:new Date().toISOString()},null,1);
+  download('words.json',payload,'application/json');
+  DIRTY=false; renderAdmin();
+  $('a-status').innerHTML='<b>&#9679; words.json downloaded</b> — now replace the file in the GitHub repository; the site updates automatically within a minute.';
+};
+
+/* ---------- init ---------- */
+loadBank();
+</script>
+</body>
+</html>
